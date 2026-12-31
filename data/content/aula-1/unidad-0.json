@@ -1,0 +1,102 @@
+{
+  "unit": "aula-1/unidad-0",
+  "modules": {
+    "en-el-aula": [
+      {
+        "type": "callout",
+        "tone": "note",
+        "title": "从第一句开始",
+        "body": "这一页只做三件事：用 **Me llamo…** 介绍自己，听懂问候和道别，并学会在课堂上问“这是什么意思”。"
+      },
+      {
+        "type": "vocabulary",
+        "title": "问候与道别",
+        "items": [
+          {
+            "term": "Hola, ¿qué tal?",
+            "translation": "你好，最近怎么样？",
+            "example": "— Hola, ¿qué tal? — Muy bien, gracias.",
+            "exampleZh": "——你好，最近怎么样？——很好，谢谢。"
+          },
+          {
+            "term": "Buenos días",
+            "translation": "早上好"
+          },
+          {
+            "term": "Buenas tardes",
+            "translation": "下午好（见面时说）"
+          },
+          {
+            "term": "Buenas noches",
+            "translation": "晚上好；晚安"
+          },
+          {
+            "term": "¿Cómo estás?",
+            "translation": "你好吗？",
+            "example": "— ¿Cómo estás? — Bien, gracias.",
+            "exampleZh": "——你好吗？——很好，谢谢。"
+          },
+          {
+            "term": "Adiós",
+            "translation": "再见"
+          },
+          {
+            "term": "Hasta luego",
+            "translation": "回头见"
+          },
+          {
+            "term": "Hasta pronto",
+            "translation": "很快再见"
+          },
+          {
+            "term": "Chao",
+            "translation": "拜拜"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "课堂用语",
+        "paragraphs": [
+          "听不懂时，直接用这几句话提问；老师与同学都会明白你想问什么。"
+        ],
+        "bullets": [
+          "¿Qué significa «…»? —— “……”是什么意思？",
+          "¿Cómo se dice «…» en español? —— “……”用西班牙语怎么说？",
+          "¿Cómo se escribe? —— 怎么拼写？",
+          "¿Cómo se pronuncia? —— 怎么发音？"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "第一次见面",
+        "question": "第一次见面，想介绍自己的名字，应该说什么？",
+        "options": [
+          "Me llamo Ana.",
+          "Hasta luego."
+        ],
+        "answer": 0,
+        "explanation": "Me llamo + 名字 用来介绍自己；Hasta luego 用于道别。",
+        "optionsZh": [
+          "我叫安娜。",
+          "回头见。"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "回应问候",
+        "question": "对方问「¿Qué tal?」，下面哪个回答最合适？",
+        "options": [
+          "Muy bien, gracias. ¿Y tú?",
+          "De nada."
+        ],
+        "answer": 0,
+        "explanation": "¿Qué tal? 问“怎么样”，可以回答 Muy bien, gracias，并反问 ¿Y tú?。",
+        "optionsZh": [
+          "很好，谢谢。你呢？",
+          "不客气。"
+        ]
+      }
+    ]
+  }
+}

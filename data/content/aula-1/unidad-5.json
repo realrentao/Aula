@@ -1,0 +1,296 @@
+{
+  "unit": "aula-1/unidad-5",
+  "modules": {
+    "empezar": [
+      {
+        "type": "callout",
+        "tone": "note",
+        "title": "学习起点",
+        "body": "从照片里的人和他们的兴趣出发：外貌与性格怎样描述？怎样表达“我喜欢 / 我不喜欢”，又怎样回应别人“我也喜欢 / 我也不喜欢”？"
+      }
+    ],
+    "comprender": [
+      {
+        "type": "text",
+        "title": "看人，也看兴趣",
+        "paragraphs": [
+          "本栏目通过人物介绍和交友信息，练习把外貌、性格、喜好与关系对应起来。读或听时，先找人名，再找表示兴趣与关系的词。"
+        ]
+      }
+    ],
+    "explorar": [
+      {
+        "type": "grammar",
+        "title": "gustar 的用法",
+        "paragraphs": [
+          "**gustar** 的主语是被喜欢的事物，不是感受的人。所以先说“我喜欢什么”，再说 **me gusta / me gustan**，并用 **a mí** 强调感受者。"
+        ],
+        "head": [
+          "喜好者",
+          "单数事物 / 动词",
+          "复数事物"
+        ],
+        "rows": [
+          [
+            "(a mí) me",
+            "me gusta la música",
+            "me gustan los libros"
+          ],
+          [
+            "(a ti) te",
+            "te gusta leer",
+            "te gustan las películas"
+          ],
+          [
+            "(a él / ella / usted) le",
+            "le gusta el cine",
+            "le gustan los conciertos"
+          ],
+          [
+            "(a nosotros / as) nos",
+            "nos gusta viajar",
+            "nos gustan los museos"
+          ],
+          [
+            "(a vosotros / as) os",
+            "os gusta cantar",
+            "os gustan las canciones"
+          ],
+          [
+            "(a ellos / ellas / ustedes) les",
+            "les gusta el arte",
+            "les gustan las exposiciones"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "Me gusta mucho la música, pero no me gustan las discotecas.",
+            "note": "同一喜好者可以搭配单数或复数事物。",
+            "translation": "我很喜欢音乐，但不喜欢迪斯科舞厅。"
+          },
+          {
+            "sentence": "¿Te gusta leer? — Sí, me encanta.",
+            "note": "encantar 的语气比 gustar 更强。",
+            "translation": "你喜欢阅读吗？——是的，我非常喜欢。"
+          }
+        ]
+      },
+      {
+        "type": "grammar",
+        "title": "物主形容词与代词",
+        "head": [
+          "",
+          "单数事物",
+          "复数事物"
+        ],
+        "rows": [
+          [
+            "我的",
+            "mi",
+            "mis"
+          ],
+          [
+            "你的",
+            "tu",
+            "tus"
+          ],
+          [
+            "他/她/您的",
+            "su",
+            "sus"
+          ],
+          [
+            "我们的",
+            "nuestro / nuestra",
+            "nuestros / nuestras"
+          ],
+          [
+            "你们的",
+            "vuestro / vuestra",
+            "vuestros / vuestras"
+          ],
+          [
+            "他们/她们/诸位的",
+            "su",
+            "sus"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "Mi hermano y mis padres viven en Sevilla.",
+            "note": "物主形容词放在名词前，并随名词的性数变化。",
+            "translation": "我哥哥（弟弟）和父母住在塞维利亚。"
+          },
+          {
+            "sentence": "Este libro es mío; el tuyo está en la mesa.",
+            "note": "重读物主代词：mío, tuyo, suyo…",
+            "translation": "这本书是我的；你的在桌子上。"
+          }
+        ]
+      },
+      {
+        "type": "grammar",
+        "title": "cuantificadores：muy / bastante / un poco",
+        "head": [
+          "表达",
+          "搭配",
+          "例子"
+        ],
+        "rows": [
+          [
+            "muy",
+            "形容词、副词",
+            "Es muy simpática."
+          ],
+          [
+            "bastante",
+            "形容词、副词",
+            "Es bastante tímido."
+          ],
+          [
+            "un poco",
+            "形容词、副词",
+            "Es un poco serio."
+          ],
+          [
+            "un poco de + 名词",
+            "不可数与可数名词",
+            "un poco de música"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "Mi hermana es bastante alegre; yo soy un poco más reservado.",
+            "note": "用程度副词调整描述的分寸。",
+            "translation": "我姐姐（妹妹）相当开朗；我则稍微内向一些。"
+          }
+        ],
+        "titleZh": "程度表达：muy / bastante / un poco"
+      },
+      {
+        "type": "vocabulary",
+        "title": "家人、性格与音乐",
+        "items": [
+          {
+            "term": "la madre / el padre",
+            "translation": "母亲 / 父亲"
+          },
+          {
+            "term": "los hermanos",
+            "translation": "兄弟姐妹"
+          },
+          {
+            "term": "el abuelo / la abuela",
+            "translation": "祖父 / 祖母"
+          },
+          {
+            "term": "simpático / antipático",
+            "translation": "友善的 / 不友善的"
+          },
+          {
+            "term": "alegre / serio",
+            "translation": "开朗的 / 严肃的"
+          },
+          {
+            "term": "tímido / hablador",
+            "translation": "害羞的 / 健谈的"
+          },
+          {
+            "term": "también / tampoco",
+            "translation": "也 / 也不"
+          },
+          {
+            "term": "la música clásica / el flamenco",
+            "translation": "古典音乐 / 弗拉门戈"
+          },
+          {
+            "term": "el concierto / el festival",
+            "translation": "音乐会 / 音乐节"
+          }
+        ]
+      }
+    ],
+    "practicar": [
+      {
+        "type": "text",
+        "title": "表达喜好与回应",
+        "bullets": [
+          "¿Te gusta la música? — Sí, me gusta mucho. （你喜欢音乐吗？——是的，我很喜欢。）",
+          "A mí también. / A mí tampoco. （我也是。／我也不。）",
+          "Yo también prefiero los conciertos. / Yo tampoco voy nunca. （我也更喜欢音乐会。／我也从不去。）",
+          "¿Qué tipo de música te gusta? — Me gusta el pop y el flamenco. （你喜欢哪种音乐？——我喜欢流行乐和弗拉门戈。）",
+          "¿Cómo es tu mejor amigo? — Es muy alegre y bastante hablador. （你最好的朋友是什么样的人？——他很开朗，也相当健谈。）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "gustar 的单复数",
+        "question": "Me ___ los libros de misterio.",
+        "options": [
+          "gustan",
+          "gusta",
+          "gusto"
+        ],
+        "answer": 0,
+        "explanation": "主语是复数 los libros，所以用 gustan。",
+        "questionZh": "我___悬疑小说。",
+        "optionsZh": [
+          "喜欢（gustan，主语为复数）",
+          "喜欢（gusta，主语为单数）",
+          "我喜欢（gusto）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "回应“我也一样”",
+        "question": "A mí ___ me gusta el jazz.",
+        "options": [
+          "también",
+          "tampoco",
+          "tampoco no"
+        ],
+        "answer": 0,
+        "explanation": "前面的人说喜欢 jazz，表达“我也喜欢”用 A mí también。",
+        "questionZh": "___，我也喜欢爵士乐。",
+        "optionsZh": [
+          "也（también）",
+          "也不（tampoco）",
+          "也不（tampoco no，错误形式）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "程度表达",
+        "question": "Mi hermano es ___ tímido; no habla mucho.",
+        "options": [
+          "bastante",
+          "muchos",
+          "muy mucho"
+        ],
+        "answer": 0,
+        "explanation": "修饰形容词用 bastante（相当）或 muy；不能把 muy 与 mucho 叠用。",
+        "questionZh": "我哥哥（弟弟）___害羞；话不多。",
+        "optionsZh": [
+          "相当（bastante）",
+          "许多（muchos）",
+          "非常非常（muy mucho，错误形式）"
+        ]
+      }
+    ],
+    "viajar": [
+      {
+        "type": "callout",
+        "tone": "culture",
+        "title": "音乐节与兴趣社群",
+        "body": "本课的文化窗口是西班牙的音乐节：人们因为共同的兴趣聚在一起。阅读节日介绍时，留意“时间、地点、演出类型”三类信息，再用本课句型介绍你参加过或想参加的活动。"
+      },
+      {
+        "type": "text",
+        "title": "我的兴趣名片",
+        "paragraphs": [
+          "写一张四行的兴趣名片：我最喜欢的音乐、最常一起听的人、我想去的音乐节、我不喜欢的音乐类型。每行至少用一个 **me gusta(n) / no me gusta(n)** 句型。"
+        ]
+      }
+    ]
+  }
+}

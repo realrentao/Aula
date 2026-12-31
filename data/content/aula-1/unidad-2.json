@@ -1,0 +1,294 @@
+{
+  "unit": "aula-1/unidad-2",
+  "modules": {
+    "empezar": [
+      {
+        "type": "callout",
+        "tone": "note",
+        "title": "学习起点",
+        "body": "从图片里的语言学习活动出发，想一想：你为什么要学西班牙语？你想在课程结束时做到什么？"
+      }
+    ],
+    "comprender": [
+      {
+        "type": "text",
+        "title": "听懂原因，找出计划",
+        "paragraphs": [
+          "本栏目通过人物访谈与课程活动介绍，练习提取“为什么学”“想学什么”“想参加什么”三类信息。"
+        ],
+        "bullets": [
+          "听或读时先找 **porque**，后面通常跟着原因。",
+          "注意 **quiero + 动词原形** 表达意图。",
+          "把人物与他想参加的活动配对，再检查是否一致。"
+        ]
+      }
+    ],
+    "explorar": [
+      {
+        "type": "grammar",
+        "title": "现在时变位：-ar、-er、-ir",
+        "paragraphs": [
+          "规则动词的现在时由词干加词尾构成。注意第一变位与第三变位的 nosotros / vosotros 形式不同。"
+        ],
+        "head": [
+          "人称",
+          "trabajar (-ar)",
+          "leer (-er)",
+          "vivir (-ir)"
+        ],
+        "rows": [
+          [
+            "yo",
+            "trabajo",
+            "leo",
+            "vivo"
+          ],
+          [
+            "tú",
+            "trabajas",
+            "lees",
+            "vives"
+          ],
+          [
+            "él / ella / usted",
+            "trabaja",
+            "lee",
+            "vive"
+          ],
+          [
+            "nosotros / nosotras",
+            "trabajamos",
+            "leemos",
+            "vivimos"
+          ],
+          [
+            "vosotros / vosotras",
+            "trabajáis",
+            "leéis",
+            "vivís"
+          ],
+          [
+            "ellos / ellas / ustedes",
+            "trabajan",
+            "leen",
+            "viven"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "Estudio español y trabajo en una empresa.",
+            "note": "学习与工作是两件并行的日常活动。",
+            "translation": "我学西班牙语，在一家公司工作。"
+          },
+          {
+            "sentence": "¿Vives en España? — Sí, vivo en Valencia.",
+            "note": "vivir 也用来表示“居住”。",
+            "translation": "你住在西班牙吗？——是的，我住在瓦伦西亚。"
+          }
+        ]
+      },
+      {
+        "type": "grammar",
+        "title": "querer、ir 与 tener",
+        "paragraphs": [
+          "表达愿望、计划与需要时，这三个动词很常用，且第一人称不规则。"
+        ],
+        "head": [
+          "人称",
+          "querer",
+          "ir",
+          "tener"
+        ],
+        "rows": [
+          [
+            "yo",
+            "quiero",
+            "voy",
+            "tengo"
+          ],
+          [
+            "tú",
+            "quieres",
+            "vas",
+            "tienes"
+          ],
+          [
+            "él / ella / usted",
+            "quiere",
+            "va",
+            "tiene"
+          ],
+          [
+            "nosotros / nosotras",
+            "queremos",
+            "vamos",
+            "tenemos"
+          ],
+          [
+            "vosotros / vosotras",
+            "queréis",
+            "vais",
+            "tenéis"
+          ],
+          [
+            "ellos / ellas / ustedes",
+            "quieren",
+            "van",
+            "tienen"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "Quiero aprender español para viajar.",
+            "note": "querer + 动词原形。",
+            "translation": "我想学西班牙语，以便去旅行。"
+          },
+          {
+            "sentence": "Voy a la escuela de idiomas los lunes.",
+            "note": "ir a + 地点。",
+            "translation": "我每周一去语言学校。"
+          }
+        ],
+        "titleZh": "表示“想、去、有”的三个常用动词 querer、ir、tener"
+      },
+      {
+        "type": "vocabulary",
+        "title": "语言与课程活动",
+        "items": [
+          {
+            "term": "el español",
+            "translation": "西班牙语"
+          },
+          {
+            "term": "el inglés",
+            "translation": "英语"
+          },
+          {
+            "term": "el francés",
+            "translation": "法语"
+          },
+          {
+            "term": "el alemán",
+            "translation": "德语"
+          },
+          {
+            "term": "el italiano",
+            "translation": "意大利语"
+          },
+          {
+            "term": "leer novelas",
+            "translation": "读小说"
+          },
+          {
+            "term": "escuchar música",
+            "translation": "听音乐"
+          },
+          {
+            "term": "practicar deportes",
+            "translation": "做运动"
+          },
+          {
+            "term": "salir con amigos",
+            "translation": "和朋友出去玩"
+          },
+          {
+            "term": "viajar",
+            "translation": "旅行"
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "porque 与 para",
+        "body": "**porque** 引出原因：*Estudio español porque me gusta la literatura.*  **para + 动词原形** 引出目的：*Estudio español para viajar.* 本单元还练习这些介词的常见搭配：**a** — Voy a clase；**con** — Hablo con mi compañera；**de** — Soy de México；**por** — Estudio por trabajo。",
+        "titleZh": "表示原因与目的的 porque 和 para"
+      }
+    ],
+    "practicar": [
+      {
+        "type": "text",
+        "title": "表达意图与程度",
+        "paragraphs": [
+          "把“想做什么”“为什么”和“做得怎么样”连起来，就能完成一段完整的学习计划。"
+        ],
+        "bullets": [
+          "Quiero aprender español para viajar por América Latina. （我想学西班牙语，以便去拉丁美洲旅行。）",
+          "Estudio español porque me interesa la literatura. （我学西班牙语，因为我对文学感兴趣。）",
+          "Hablo bien inglés, pero hablo regular italiano. （我英语说得好，但意大利语说得一般。）",
+          "¿Qué quieres hacer en este curso? （你想在这门课程里做什么？）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "表达愿望",
+        "question": "Yo ___ aprender español para viajar.",
+        "options": [
+          "quiero",
+          "quieres",
+          "quiere"
+        ],
+        "answer": 0,
+        "explanation": "主语 yo 对应 quiero。",
+        "questionZh": "我___学西班牙语，以便去旅行。",
+        "optionsZh": [
+          "我想（yo）",
+          "你想（tú）",
+          "他／她／您想（él／ella／usted）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "连接原因",
+        "question": "Me interesa la literatura, ___ estudio español.",
+        "options": [
+          "porque",
+          "pero",
+          "con"
+        ],
+        "answer": 0,
+        "explanation": "后半句是学习西班牙语的原因，用 porque 连接。",
+        "questionZh": "我对文学感兴趣，___我学西班牙语。",
+        "optionsZh": [
+          "因为（porque）",
+          "但是（pero）",
+          "和（con）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "规则动词",
+        "question": "Nosotros ___ español todos los días.",
+        "options": [
+          "estudiamos",
+          "estudia",
+          "estudio"
+        ],
+        "answer": 0,
+        "explanation": "nosotros 的 -ar 动词词尾是 -amos。",
+        "questionZh": "我们每天___西班牙语。",
+        "optionsZh": [
+          "我们学习（estudiamos）",
+          "他／她学习（estudia）",
+          "我学习（estudio）"
+        ]
+      }
+    ],
+    "viajar": [
+      {
+        "type": "callout",
+        "tone": "culture",
+        "title": "El español en el mundo",
+        "body": "西班牙语是世界上使用人数最多的语言之一，在二十多个国家和地区具有官方地位。学会它，就能与横跨欧洲、美洲和非洲的社区建立联系。",
+        "titleZh": "世界上的西班牙语"
+      },
+      {
+        "type": "text",
+        "title": "把语言变成计划",
+        "paragraphs": [
+          "读一读西语世界的地图与语言数据，然后回答：你所在的地区有哪些西班牙语母语者？你想先去哪个西班牙语国家或城市？"
+        ]
+      }
+    ]
+  }
+}

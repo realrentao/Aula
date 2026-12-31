@@ -1,0 +1,270 @@
+{
+  "unit": "aula-1/unidad-3",
+  "modules": {
+    "empezar": [
+      {
+        "type": "callout",
+        "tone": "note",
+        "title": "学习起点",
+        "body": "世界地图上有好几座叫 Santiago 的城市。先看图片和地名，再带着“在哪里、有什么、气候怎样”这三个问题进入本课。"
+      }
+    ],
+    "comprender": [
+      {
+        "type": "text",
+        "title": "在地图上找信息",
+        "paragraphs": [
+          "本栏目通过旅行路线、国家档案和知识竞答，练习从地图与短文中提取国家、城市、地理与气候信息。"
+        ],
+        "bullets": [
+          "看到城市名，先找它所在的国家与位置。",
+          "区分 **es**（身份/特征）与 **está**（位置/状态）。",
+          "记住疑问词组：**¿Dónde…? / ¿Cuántos…? / ¿Cómo es…?**"
+        ]
+      }
+    ],
+    "explorar": [
+      {
+        "type": "grammar",
+        "title": "hay 与 estar",
+        "paragraphs": [
+          "两者都可译成“有/在”，但功能不同。**hay** 表示“某处存在某物”，**estar** 表示“某人或某物位于某处”。"
+        ],
+        "head": [
+          "结构",
+          "用法",
+          "例子"
+        ],
+        "rows": [
+          [
+            "hay + 名词",
+            "某地存在某物（不确指）",
+            "En Santiago hay una catedral."
+          ],
+          [
+            "estar + 地点",
+            "人或物所处的位置",
+            "Santiago está en Chile."
+          ],
+          [
+            "¿Dónde está…?",
+            "询问具体地点",
+            "¿Dónde está la plaza?"
+          ],
+          [
+            "¿Hay…?",
+            "询问是否存在",
+            "¿Hay una playa cerca?"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "En el norte hay montañas; el sur está cerca del mar.",
+            "note": "同时对比存在与位置。",
+            "translation": "北部有山；南部靠近大海。"
+          }
+        ],
+        "titleZh": "表示“有／存在”的 hay 与表示“在／位于”的 estar"
+      },
+      {
+        "type": "grammar",
+        "title": "muy 与 mucho",
+        "head": [
+          "形式",
+          "用法",
+          "例子"
+        ],
+        "rows": [
+          [
+            "muy + 形容词 / 副词",
+            "程度“很”",
+            "muy bonito, muy lejos"
+          ],
+          [
+            "mucho + 动词",
+            "频率/程度“很多”",
+            "Viajamos mucho."
+          ],
+          [
+            "mucho/-a/-os/-as + 名词",
+            "数量“很多”",
+            "mucha gente, muchos países"
+          ],
+          [
+            "el / la más + 形容词",
+            "最高级“最……”",
+            "Es la ciudad más bonita."
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "En Chile hay mucha gente y muchos paisajes muy variados.",
+            "note": "mucho 与 muy 的分工。",
+            "translation": "智利人口众多，风景也多种多样。"
+          }
+        ],
+        "titleZh": "程度副词 muy 与数量词 mucho"
+      },
+      {
+        "type": "grammar",
+        "title": "疑问词",
+        "head": [
+          "疑问词",
+          "询问内容",
+          "例子"
+        ],
+        "rows": [
+          [
+            "¿Qué…?",
+            "事物、定义",
+            "¿Qué es la Patagonia?"
+          ],
+          [
+            "¿Cuál / ¿Cuáles…?",
+            "在若干选项中选",
+            "¿Cuál es tu ciudad?"
+          ],
+          [
+            "¿Cuánto/-a/-os/-as…?",
+            "数量",
+            "¿Cuántos habitantes tiene?"
+          ],
+          [
+            "¿Dónde…?",
+            "地点",
+            "¿Dónde está Santiago?"
+          ],
+          [
+            "¿Cómo…?",
+            "方式、状态、气候",
+            "¿Cómo es el clima?"
+          ]
+        ]
+      },
+      {
+        "type": "vocabulary",
+        "title": "气候、地理与旅行",
+        "items": [
+          {
+            "term": "Hace sol / calor / frío",
+            "translation": "天气晴朗 / 热 / 冷"
+          },
+          {
+            "term": "Llueve / Nieva",
+            "translation": "下雨 / 下雪"
+          },
+          {
+            "term": "Está nublado",
+            "translation": "多云"
+          },
+          {
+            "term": "la montaña",
+            "translation": "山"
+          },
+          {
+            "term": "el río / el mar",
+            "translation": "河流 / 海"
+          },
+          {
+            "term": "la isla / el desierto / la selva",
+            "translation": "岛屿 / 沙漠 / 雨林"
+          },
+          {
+            "term": "la capital",
+            "translation": "首都"
+          },
+          {
+            "term": "los habitantes",
+            "translation": "居民；人口"
+          },
+          {
+            "term": "un lugar de interés turístico",
+            "translation": "旅游胜地"
+          }
+        ]
+      }
+    ],
+    "practicar": [
+      {
+        "type": "text",
+        "title": "介绍一个国家或城市",
+        "bullets": [
+          "¿Dónde está…? — Está en… （……在哪里？——它在……）",
+          "¿Qué hay en…? — Hay… （……有什么？——有……）",
+          "¿Cómo es el clima? — Hace… y… （气候怎么样？——天气……又……）",
+          "¿Cuál es el plato típico? — El plato típico es… （特色菜是什么？——特色菜是……）",
+          "¿Te sorprende? — Sí, me sorprende que… （这让你感到惊讶吗？——是的，让我惊讶的是……）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "存在还是位置",
+        "question": "En Santiago ___ muchas montañas.",
+        "options": [
+          "hay",
+          "está",
+          "es"
+        ],
+        "answer": 0,
+        "explanation": "表示“某处存在某物”用 hay。",
+        "questionZh": "圣地亚哥___许多山。",
+        "optionsZh": [
+          "有（hay，表存在）",
+          "在（está，表位置）",
+          "是（es）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "位置",
+        "question": "Santiago ___ en Chile.",
+        "options": [
+          "está",
+          "hay",
+          "tiene"
+        ],
+        "answer": 0,
+        "explanation": "表示具体位置用 estar：Santiago está en Chile.",
+        "questionZh": "圣地亚哥___智利。",
+        "optionsZh": [
+          "位于（está）",
+          "有（hay）",
+          "有／拥有（tiene）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "询问气候",
+        "question": "¿___ es el clima en tu país?",
+        "options": [
+          "Cómo",
+          "Dónde",
+          "Cuántos"
+        ],
+        "answer": 0,
+        "explanation": "询问“气候怎么样”用 ¿Cómo es…?。",
+        "questionZh": "你所在国家的气候___？",
+        "optionsZh": [
+          "怎么样（Cómo）",
+          "在哪里（Dónde）",
+          "多少（Cuántos）"
+        ]
+      }
+    ],
+    "viajar": [
+      {
+        "type": "callout",
+        "tone": "culture",
+        "title": "西语世界知识竞赛",
+        "body": "本课最后用一场“世界西语知识竞赛”串联国家、首都、地理和名胜。复习时可以把每个国家整理成“位置—气候—一个特色”三栏，再和同伴互相提问。"
+      },
+      {
+        "type": "text",
+        "title": "令人惊讶的西语世界",
+        "paragraphs": [
+          "阅读课本中的“Imágenes sorprendentes del mundo hispano”图片，挑一个国家或自然景观，用 **hay / está / es** 各写一句话。"
+        ]
+      }
+    ]
+  }
+}

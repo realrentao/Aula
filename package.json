@@ -1,0 +1,16 @@
+{
+  "name": "aula-campus",
+  "version": "4.1.0",
+  "private": true,
+  "type": "module",
+  "description": "AULA 学习空间：六册《Aula Nueva Edición》教材的互动学习网站框架",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/validate.mjs",
+    "content:init": "node scripts/ensure-content.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

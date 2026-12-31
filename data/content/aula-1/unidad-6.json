@@ -1,0 +1,294 @@
+{
+  "unit": "aula-1/unidad-6",
+  "modules": {
+    "empezar": [
+      {
+        "type": "callout",
+        "tone": "note",
+        "title": "学习起点",
+        "body": "从周二下午的日程开始，观察自己和同学什么时候起床、上课、吃饭、睡觉。把一天排成顺序，就能说清自己的习惯。"
+      }
+    ],
+    "comprender": [
+      {
+        "type": "text",
+        "title": "从漫画到时间表",
+        "paragraphs": [
+          "本栏目用生活习惯测试、漫画人物和时间表，练习理解频率、时间与日常活动。读完后试着用一句话概括一个人物：*Es una persona que…*"
+        ]
+      }
+    ],
+    "explorar": [
+      {
+        "type": "grammar",
+        "title": "代词式动词",
+        "paragraphs": [
+          "表示“对自己做某事”的动词常以 **-se** 结尾，变位时代词放在动词前：**me, te, se, nos, os, se**。"
+        ],
+        "head": [
+          "人称",
+          "levantarse",
+          "ducharse"
+        ],
+        "rows": [
+          [
+            "yo",
+            "me levanto",
+            "me ducho"
+          ],
+          [
+            "tú",
+            "te levantas",
+            "te duchas"
+          ],
+          [
+            "él / ella / usted",
+            "se levanta",
+            "se ducha"
+          ],
+          [
+            "nosotros / nosotras",
+            "nos levantamos",
+            "nos duchamos"
+          ],
+          [
+            "vosotros / vosotras",
+            "os levantáis",
+            "os ducháis"
+          ],
+          [
+            "ellos / ellas / ustedes",
+            "se levantan",
+            "se duchan"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "Me levanto a las siete y media.",
+            "note": "代词 me 放在变位动词前。",
+            "translation": "我七点半起床。"
+          },
+          {
+            "sentence": "Voy a ducharme después de desayunar.",
+            "note": "代词也可以接在动词原形后。",
+            "translation": "吃完早餐后我去洗澡。"
+          }
+        ]
+      },
+      {
+        "type": "grammar",
+        "title": "现在时中的常见不规则动词",
+        "head": [
+          "人称",
+          "hacer",
+          "salir",
+          "poner",
+          "tener"
+        ],
+        "rows": [
+          [
+            "yo",
+            "hago",
+            "salgo",
+            "pongo",
+            "tengo"
+          ],
+          [
+            "tú",
+            "haces",
+            "sales",
+            "pones",
+            "tienes"
+          ],
+          [
+            "él / ella / usted",
+            "hace",
+            "sale",
+            "pone",
+            "tiene"
+          ],
+          [
+            "nosotros / nosotras",
+            "hacemos",
+            "salimos",
+            "ponemos",
+            "tenemos"
+          ],
+          [
+            "vosotros / vosotras",
+            "hacéis",
+            "salís",
+            "ponéis",
+            "tenéis"
+          ],
+          [
+            "ellos / ellas / ustedes",
+            "hacen",
+            "salen",
+            "ponen",
+            "tienen"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "Siempre hago la cama después de desayunar.",
+            "note": "hacer 的第一人称是 hago。",
+            "translation": "我总是在吃完早餐后整理床铺。"
+          },
+          {
+            "sentence": "Los sábados salgo con mis amigos.",
+            "note": "salir 的第一人称是 salgo。",
+            "translation": "星期六我和朋友们出去玩。"
+          }
+        ]
+      },
+      {
+        "type": "grammar",
+        "title": "问时间与说时间",
+        "paragraphs": [
+          "钟点用 **ser**，并带定冠词；一小时用单数，其余用复数。"
+        ],
+        "bullets": [
+          "¿Qué hora es? — Es la una. / Son las dos.",
+          "Son las tres y media. / Son las cuatro y cuarto.",
+          "Son las cinco menos diez. / Son las seis en punto.",
+          "¿A qué hora…? — A las ocho de la mañana."
+        ],
+        "examples": [
+          {
+            "sentence": "¿A qué hora te levantas? — A las siete y media.",
+            "note": "询问习惯性的时间用 a qué hora。",
+            "translation": "你几点起床？——七点半。"
+          }
+        ]
+      },
+      {
+        "type": "vocabulary",
+        "title": "星期、一天与日常活动",
+        "items": [
+          {
+            "term": "lunes, martes, miércoles, jueves, viernes",
+            "translation": "周一至周五"
+          },
+          {
+            "term": "sábado, domingo",
+            "translation": "周六、周日"
+          },
+          {
+            "term": "la mañana / la tarde / la noche",
+            "translation": "早上 / 下午 / 晚上"
+          },
+          {
+            "term": "desayunar / comer / cenar",
+            "translation": "吃早饭 / 吃午饭 / 吃晚饭"
+          },
+          {
+            "term": "hacer la cama",
+            "translation": "整理床铺"
+          },
+          {
+            "term": "acostarse",
+            "translation": "上床睡觉"
+          },
+          {
+            "term": "todos los días / a veces / nunca",
+            "translation": "每天 / 有时 / 从不"
+          },
+          {
+            "term": "primero / después / luego",
+            "translation": "首先 / 然后 / 接着"
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "同意与不同意",
+        "body": "肯定句后表示“我也是”用 **Yo también / Yo sí**；否定句后表示“我也不”用 **Yo tampoco / Yo no**。注意不要只说 *Yo también no*。"
+      }
+    ],
+    "practicar": [
+      {
+        "type": "text",
+        "title": "描述我的日常",
+        "bullets": [
+          "Me levanto a las… y desayuno… （我……点起床，早餐吃……）",
+          "Primero…, después… y luego… （首先……，然后……，接着……）",
+          "Todos los días… / A veces… / Nunca… （每天……／有时……／从不……）",
+          "Los sábados salgo con… y vuelvo a casa a las… （星期六我和……出去，……点回家。）",
+          "Yo también… / Yo tampoco… （我也是……／我也不……）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "说时间",
+        "question": "___ las ocho y media.",
+        "options": [
+          "Son",
+          "Es",
+          "Está"
+        ],
+        "answer": 0,
+        "explanation": "八点半是复数钟点，用 Son las ocho y media；一点用 Es la una。",
+        "questionZh": "现在___八点半。",
+        "optionsZh": [
+          "是（Son，复数钟点）",
+          "是（Es，单数钟点）",
+          "在（Está）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "代词式动词",
+        "question": "Yo ___ a las siete.",
+        "options": [
+          "me levanto",
+          "me levantas",
+          "se levanto"
+        ],
+        "answer": 0,
+        "explanation": "levantarse 的 yo 形式是 me levanto。",
+        "questionZh": "我七点___。",
+        "optionsZh": [
+          "我起床（me levanto）",
+          "你起床（me levantas）",
+          "他／她起床（se levanto）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "询问时间",
+        "question": "¿A qué hora ___ todos los días?",
+        "options": [
+          "desayunas",
+          "desayunar",
+          "desayuna"
+        ],
+        "answer": 0,
+        "explanation": "主语是 tú，习惯性动作的现在时形式是 desayunas。",
+        "questionZh": "你每天几点___？",
+        "optionsZh": [
+          "吃早餐（desayunas）",
+          "吃早餐（desayunar，原形）",
+          "吃早餐（desayuna）"
+        ]
+      }
+    ],
+    "viajar": [
+      {
+        "type": "callout",
+        "tone": "culture",
+        "title": "El día de Reyes",
+        "body": "西班牙的三王节在每年 1 月 6 日。许多城市在 1 月 5 日傍晚举行 **cabalgata**（三王游行），孩子们会在第二天早晨收到礼物。阅读时留意：*¿Qué día es? ¿Cuándo es la cabalgata? ¿Qué hacen las familias?*",
+        "titleZh": "三王节"
+      },
+      {
+        "type": "text",
+        "title": "节日里的一天",
+        "paragraphs": [
+          "对比一个中国传统节日和一个西班牙语国家节日：在什么时间、和谁一起、做什么、吃什么。用本课的时间和顺序表达写成 5–6 句短文。"
+        ]
+      }
+    ]
+  }
+}

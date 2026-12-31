@@ -1,0 +1,287 @@
+{
+  "unit": "aula-1/unidad-7",
+  "modules": {
+    "empezar": [
+      {
+        "type": "callout",
+        "tone": "note",
+        "title": "学习起点",
+        "body": "从一张餐桌开始：先认食材，再学点餐、询问做法和结账。本课的每个句型，都可以直接在西班牙语餐厅或小酒吧里用上。"
+      }
+    ],
+    "comprender": [
+      {
+        "type": "text",
+        "title": "看懂菜单，听懂点单",
+        "paragraphs": [
+          "本栏目通过西班牙三明治、菜单与点餐对话，练习找出菜品、食材和价格。读菜单时先看类别（**primeros / segundos / postres**），再圈出不认识的食材词。"
+        ]
+      }
+    ],
+    "explorar": [
+      {
+        "type": "grammar",
+        "title": "用 se 表达无人称",
+        "paragraphs": [
+          "当说话人不指出具体是谁做某事时，可以用 **se + 动词第三人称单数**，相当于汉语的“人们…… / 这里……”。"
+        ],
+        "head": [
+          "结构",
+          "例子",
+          "含义"
+        ],
+        "rows": [
+          [
+            "se + 动词单数",
+            "En España se cena tarde.",
+            "在西班牙人们很晚吃晚饭。"
+          ],
+          [
+            "se + 动词单数",
+            "Aquí se come muy bien.",
+            "这里吃得很好。"
+          ],
+          [
+            "se + 动词单数",
+            "¿Cómo se prepara este plato?",
+            "这道菜怎么做？"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "En Extremadura se elabora un jamón ibérico riquísimo.",
+            "note": "不强调具体生产者，只说“当地制作”。",
+            "translation": "埃斯特雷马杜拉制作一种非常美味的伊比利亚火腿。"
+          }
+        ]
+      },
+      {
+        "type": "grammar",
+        "title": "直接宾语代词 lo / la / los / las",
+        "paragraphs": [
+          "直接宾语是“东西”时，可以用 **lo / la / los / las** 代替，并放在变位动词前。"
+        ],
+        "head": [
+          "",
+          "单数",
+          "复数"
+        ],
+        "rows": [
+          [
+            "阳性",
+            "lo",
+            "los"
+          ],
+          [
+            "阴性",
+            "la",
+            "las"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "¿El pescado? Lo pido a la plancha.",
+            "note": "lo 代替 el pescado。",
+            "translation": "鱼吗？我点了烤鱼。"
+          },
+          {
+            "sentence": "¿Las patatas? Las quiero asadas.",
+            "note": "las 代替 las patatas。",
+            "translation": "土豆吗？我想要烤土豆。"
+          },
+          {
+            "sentence": "¿Me trae la cuenta, por favor?",
+            "note": "点餐和结账的礼貌公式。",
+            "translation": "请帮我拿一下账单，好吗？"
+          }
+        ],
+        "titleZh": "直接宾语代词 lo / la / los / las 的用法"
+      },
+      {
+        "type": "grammar",
+        "title": "poner 与 traer",
+        "head": [
+          "人称",
+          "poner",
+          "traer"
+        ],
+        "rows": [
+          [
+            "yo",
+            "pongo",
+            "traigo"
+          ],
+          [
+            "tú",
+            "pones",
+            "traes"
+          ],
+          [
+            "él / ella / usted",
+            "pone",
+            "trae"
+          ],
+          [
+            "nosotros / nosotras",
+            "ponemos",
+            "traemos"
+          ],
+          [
+            "vosotros / vosotras",
+            "ponéis",
+            "traéis"
+          ],
+          [
+            "ellos / ellas / ustedes",
+            "ponen",
+            "traen"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "¿Me pone un café, por favor?",
+            "note": "点单时常用 me pone…",
+            "translation": "请给我来一杯咖啡，好吗？"
+          },
+          {
+            "sentence": "¿Me trae la carta?",
+            "note": "请对方把菜单拿来。",
+            "translation": "请把菜单拿给我，好吗？"
+          }
+        ],
+        "titleZh": "点单时常用的 poner 与 traer"
+      },
+      {
+        "type": "vocabulary",
+        "title": "食物、餐次与做法",
+        "items": [
+          {
+            "term": "el desayuno / la comida / la cena",
+            "translation": "早餐 / 午餐 / 晚餐"
+          },
+          {
+            "term": "el pan / el arroz / la carne / el pescado",
+            "translation": "面包 / 米饭 / 肉 / 鱼"
+          },
+          {
+            "term": "la verdura / la fruta / el huevo",
+            "translation": "蔬菜 / 水果 / 鸡蛋"
+          },
+          {
+            "term": "a la plancha",
+            "translation": "铁板煎的"
+          },
+          {
+            "term": "frito / cocido / asado",
+            "translation": "油炸的 / 煮的 / 烤的"
+          },
+          {
+            "term": "el primer plato / el segundo plato / el postre",
+            "translation": "头盘 / 主菜 / 甜点"
+          },
+          {
+            "term": "la bebida",
+            "translation": "饮料"
+          },
+          {
+            "term": "la cuenta",
+            "translation": "账单"
+          },
+          {
+            "term": "¿Qué lleva?",
+            "translation": "里面有什么配料？"
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "在餐厅里",
+        "body": "入座说 **¿Tienen mesa para dos?**；看菜单说 **¿Me trae la carta?**；点单说 **De primero… y de segundo…**；需要时问 **¿Qué lleva este plato?**；结账说 **¿Me trae la cuenta, por favor?**"
+      }
+    ],
+    "practicar": [
+      {
+        "type": "text",
+        "title": "点一份今日菜单",
+        "bullets": [
+          "De primero, una sopa; de segundo, pescado a la plancha. （第一道菜是汤；第二道菜是烤鱼。）",
+          "Para beber, agua sin gas. （饮料要无气矿泉水。）",
+          "¿Qué lleva el bocadillo? — Lleva pan, jamón y queso. （这个三明治里有什么？——有面包、火腿和奶酪。）",
+          "¿Me trae la cuenta, por favor? — Son doce euros. （请帮我拿一下账单，好吗？——一共十二欧元。）",
+          "Lo pido sin cebolla, por favor. （请做成不加洋葱的。）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "餐厅礼貌用语",
+        "question": "¿___ trae la cuenta, por favor?",
+        "options": [
+          "Me",
+          "Te",
+          "Le"
+        ],
+        "answer": 0,
+        "explanation": "对服务员说话时，用 me trae 表示“请给我拿……”。",
+        "questionZh": "请___拿一下账单，好吗？",
+        "optionsZh": [
+          "给我（me）",
+          "给你（te）",
+          "给他／她／您（le）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "直接宾语代词",
+        "question": "¿Quieres el agua? Sí, ___ quiero.",
+        "options": [
+          "la",
+          "lo",
+          "las"
+        ],
+        "answer": 0,
+        "explanation": "agua 是阴性单数名词，用 la 代替。",
+        "questionZh": "你想要水吗？是的，我___想要。",
+        "optionsZh": [
+          "它（la，阴性单数）",
+          "它（lo，阳性单数）",
+          "它们（las，阴性复数）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "无人称 se",
+        "question": "En España ___ mucha verdura.",
+        "options": [
+          "se come",
+          "se comen",
+          "come"
+        ],
+        "answer": 0,
+        "explanation": "无人称 se 后接动词第三人称单数：se come。",
+        "questionZh": "在西班牙，人们___很多蔬菜。",
+        "optionsZh": [
+          "吃（se come，无人称）",
+          "吃（se comen，配搭错误）",
+          "吃（come，第三人称单数）"
+        ]
+      }
+    ],
+    "viajar": [
+      {
+        "type": "callout",
+        "tone": "culture",
+        "title": "Comida en la calle",
+        "body": "从西班牙的 tapas、bocadillos 到墨西哥的 tacos、秘鲁的 anticuchos，街头小吃是理解西语世界日常生活的一把钥匙。本课以几篇美食短文为例，观察“食材—做法—地区”如何构成一种地方味道。",
+        "titleZh": "街头小吃"
+      },
+      {
+        "type": "text",
+        "title": "介绍一道你熟悉的食物",
+        "paragraphs": [
+          "选一道你喜欢的食物，写 4–5 句说明：它来自哪里、主要食材、怎么做、什么时候吃。尽量用上 **se prepara / se come / lleva / está buenísimo**。"
+        ]
+      }
+    ]
+  }
+}

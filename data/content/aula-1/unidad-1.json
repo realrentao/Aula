@@ -1,0 +1,1100 @@
+{
+  "unit": "aula-1/unidad-1",
+  "modules": {
+    "empezar": [
+      {
+        "type": "illustration",
+        "title": "1. Palabras en español",
+        "intro": "Mira las fotografías. ¿Qué palabras españolas ya entiendes? Primero intenta recordar su significado; después compruébalo en la lista.",
+        "variant": "masonry",
+        "columns": 3,
+        "items": [
+          {
+            "src": "assets/illustrations/aula-1/u1-calle-almendro.webp",
+            "alt": "街牌照片：Calle del Almendro，一棵开花的树",
+            "caption": "Calle del Almendro",
+            "captionZh": "杏仁街"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-cine-ideal.webp",
+            "alt": "电影院正面照片：Cine Ideal",
+            "caption": "Cine Ideal",
+            "captionZh": "理想电影院"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-museo.webp",
+            "alt": "博物馆墙面照片：Museo de Arte e Historia de Guanajuato",
+            "caption": "Museo de Arte e Historia",
+            "captionZh": "艺术与历史博物馆"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-taxi.webp",
+            "alt": "街头出租车和 TAXI 顶灯照片",
+            "caption": "Taxi",
+            "captionZh": "出租车"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-teatro.webp",
+            "alt": "黄色剧院建筑照片：Teatro Cervantes",
+            "caption": "Teatro Cervantes",
+            "captionZh": "塞万提斯剧院"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-metro-sol.webp",
+            "alt": "马德里地铁站的红色菱形标志和 Sol 街牌",
+            "caption": "Metro Sol",
+            "captionZh": "太阳门地铁站"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-drogueria.webp",
+            "alt": "街角日化与香水店门面照片",
+            "caption": "Droguería y perfumería",
+            "captionZh": "日化与香水店"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-meson-tapas.webp",
+            "alt": "供应 tapas 的小酒馆门面照片",
+            "caption": "Mesón · tapas",
+            "captionZh": "小酒馆 · 塔帕斯"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-menu-dia.webp",
+            "alt": "写着 Menú del Día 的黑色菜单板照片",
+            "caption": "Menú del día",
+            "captionZh": "今日套餐"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-hotel.webp",
+            "alt": "Hotel Alfonso 酒店外墙和招牌照片",
+            "caption": "Hotel Alfonso",
+            "captionZh": "阿方索酒店"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-aeropuerto.webp",
+            "alt": "蓝底白字的 Aeropuerto Internacional 机场指示牌照片",
+            "caption": "Aeropuerto Internacional",
+            "captionZh": "国际机场"
+          }
+        ],
+        "titleZh": "1. 西班牙语里的单词",
+        "introZh": "看这些照片：哪些西班牙语单词你已经认识了？先试着回忆它们的意思，再在下面的词表里核对。"
+      },
+      {
+        "type": "lexicon",
+        "title": "¿Qué significa?",
+        "instructions": "Toca una palabra para ver su significado en chino. También puedes mostrar u ocultar todos los significados.",
+        "items": [
+          {
+            "term": "Calle del Almendro",
+            "translation": "杏仁街"
+          },
+          {
+            "term": "Cine Ideal",
+            "translation": "理想电影院"
+          },
+          {
+            "term": "Museo de Arte e Historia",
+            "translation": "艺术与历史博物馆"
+          },
+          {
+            "term": "Taxi",
+            "translation": "出租车"
+          },
+          {
+            "term": "Teatro Cervantes",
+            "translation": "塞万提斯剧院"
+          },
+          {
+            "term": "Metro Sol",
+            "translation": "太阳门地铁站"
+          },
+          {
+            "term": "Droguería y perfumería",
+            "translation": "日化与香水店"
+          },
+          {
+            "term": "Mesón · tapas",
+            "translation": "小酒馆 · 塔帕斯小吃"
+          },
+          {
+            "term": "Menú del día",
+            "translation": "今日套餐"
+          },
+          {
+            "term": "Hotel Alfonso",
+            "translation": "阿方索酒店"
+          },
+          {
+            "term": "Aeropuerto Internacional",
+            "translation": "国际机场"
+          }
+        ],
+        "titleZh": "它们是什么意思？",
+        "instructionsZh": "点击单词查看中文释义，也可以一次显示或隐藏全部释义。"
+      },
+      {
+        "type": "callout",
+        "tone": "culture",
+        "title": "¿Dónde estamos?",
+        "body": "Estas fotografías muestran calles y carteles de España y de otros países hispanohablantes. Fíjate en que muchas palabras son transparentes: **cine, taxi, metro, teatro, hotel, menú**.",
+        "titleZh": "这些地方在哪里？",
+        "translation": "这些照片展示了西班牙和其他西班牙语国家的街道与招牌。注意，很多词一眼就能看懂：**cine、taxi、metro、teatro、hotel、menú**。"
+      }
+    ],
+    "comprender": [
+      {
+        "type": "profiles",
+        "title": "2. Estudiantes de español",
+        "intro": "Lee las seis presentaciones. ¿Quién estudia español? ¿Quién es profesora? Después contesta las preguntas.",
+        "items": [
+          {
+            "name": "Ayesha",
+            "image": "assets/illustrations/aula-1/u1-ayesha.webp",
+            "imageAlt": "Ayesha 的肖像照片",
+            "text": "Me llamo Ayesha y soy inglesa. Soy empresaria. Tengo una empresa de informática.",
+            "translation": "我叫 Ayesha，是英国人。我是企业主，经营一家信息技术公司。"
+          },
+          {
+            "name": "Gibson",
+            "image": "assets/illustrations/aula-1/u1-gibson.webp",
+            "imageAlt": "Gibson 在厨房工作的照片",
+            "text": "Hola, soy Gibson. Soy brasileño y trabajo de cocinero.",
+            "translation": "你好，我是 Gibson。我是巴西人，职业是厨师。"
+          },
+          {
+            "name": "Ulrich",
+            "image": "assets/illustrations/aula-1/u1-ulrich.webp",
+            "imageAlt": "Ulrich 在书桌前画图的照片",
+            "text": "Me llamo Ulrich. Soy alemán y soy estudiante de arquitectura.",
+            "translation": "我叫 Ulrich，是德国人，学建筑。"
+          },
+          {
+            "name": "Frida",
+            "image": "assets/illustrations/aula-1/u1-frida.webp",
+            "imageAlt": "Frida 站在旅行海报前的照片",
+            "text": "Me llamo Frida. Soy sueca y trabajo en una agencia de viajes.",
+            "translation": "我叫 Frida，是瑞典人，在一家旅行社工作。"
+          },
+          {
+            "name": "Ana",
+            "image": "assets/illustrations/aula-1/u1-ana.webp",
+            "imageAlt": "Ana 在黑板书前转头微笑的照片",
+            "text": "Hola, mi nombre es Ana. Soy argentina y soy profesora de español.",
+            "translation": "你好，我叫 Ana，是阿根廷人，我是西班牙语老师。"
+          },
+          {
+            "name": "Paola",
+            "image": "assets/illustrations/aula-1/u1-paola.webp",
+            "imageAlt": "Paola 背着相机站在户外的照片",
+            "text": "Hola, soy Paola. Soy italiana, de Milán. Soy periodista.",
+            "translation": "你好，我是 Paola，意大利米兰人，我是记者。"
+          }
+        ],
+        "titleZh": "2. 学西班牙语的学生",
+        "introZh": "读一读六个人的自我介绍：谁在学西班牙语？谁是老师？接着回答问题。"
+      },
+      {
+        "type": "quiz",
+        "title": "¿Quién es el intruso?",
+        "question": "Todas estas personas estudian español excepto una. ¿Quién es?",
+        "options": [
+          "Ayesha",
+          "Gibson",
+          "Ulrich",
+          "Frida",
+          "Ana",
+          "Paola"
+        ],
+        "answer": 4,
+        "explanation": "Ana no estudia español: es profesora de español. Las otras cinco personas estudian español. 中文：Ana 不是学生，她是西班牙语老师；其余五人都学西班牙语。",
+        "titleZh": "谁是那个“例外”？",
+        "questionZh": "这些人都在学西班牙语，只有一个人例外。是谁？",
+        "optionsZh": [
+          "阿伊莎",
+          "吉布森",
+          "乌尔里希",
+          "芙丽达",
+          "安娜",
+          "保拉"
+        ]
+      },
+      {
+        "type": "fill",
+        "title": "Completa las fichas",
+        "instructions": "Completa los datos de los estudiantes. Puedes escribir con o sin tilde; se aceptan distintas respuestas equivalentes.",
+        "items": [
+          {
+            "prompt": "Ayesha · Nacionalidad",
+            "answers": [
+              "inglesa"
+            ],
+            "promptZh": "艾莎 · 国籍"
+          },
+          {
+            "prompt": "Ayesha · Profesión",
+            "answers": [
+              "empresaria"
+            ],
+            "promptZh": "艾莎 · 职业"
+          },
+          {
+            "prompt": "Gibson · Nacionalidad",
+            "answers": [
+              "brasileño"
+            ],
+            "promptZh": "吉布森 · 国籍"
+          },
+          {
+            "prompt": "Gibson · Profesión",
+            "answers": [
+              "cocinero"
+            ],
+            "promptZh": "吉布森 · 职业"
+          },
+          {
+            "prompt": "Ulrich · Nacionalidad",
+            "answers": [
+              "alemán"
+            ],
+            "promptZh": "乌尔里希 · 国籍"
+          },
+          {
+            "prompt": "Ulrich · Profesión / estudios",
+            "answers": [
+              "estudiante de arquitectura",
+              "estudiante"
+            ],
+            "promptZh": "乌尔里希 · 职业／所学专业"
+          },
+          {
+            "prompt": "Frida · Nacionalidad",
+            "answers": [
+              "sueca"
+            ],
+            "promptZh": "芙丽达 · 国籍"
+          },
+          {
+            "prompt": "Frida · Profesión",
+            "answers": [
+              "trabaja en una agencia de viajes",
+              "agencia de viajes"
+            ],
+            "promptZh": "芙丽达 · 职业"
+          },
+          {
+            "prompt": "Ana · Nacionalidad",
+            "answers": [
+              "argentina"
+            ],
+            "promptZh": "安娜 · 国籍"
+          },
+          {
+            "prompt": "Ana · Profesión",
+            "answers": [
+              "profesora de español",
+              "profesora"
+            ],
+            "promptZh": "安娜 · 职业"
+          },
+          {
+            "prompt": "Paola · Nacionalidad",
+            "answers": [
+              "italiana"
+            ],
+            "promptZh": "保拉 · 国籍"
+          },
+          {
+            "prompt": "Paola · Profesión",
+            "answers": [
+              "periodista"
+            ],
+            "promptZh": "保拉 · 职业"
+          }
+        ],
+        "titleZh": "补全人物资料卡",
+        "instructionsZh": "补全这些学生的资料。重音符号可写可不写，也接受意思相同的不同答案。"
+      }
+    ],
+    "explorar": [
+      {
+        "type": "illustration",
+        "title": "4. Las cosas de la clase",
+        "intro": "¿Conoces el nombre de estas cosas? Mira los objetos y después relaciónalos con su significado.",
+        "variant": "figures",
+        "columns": 1,
+        "items": [
+          {
+            "src": "assets/illustrations/aula-1/u1-objetos-clase.webp",
+            "alt": "原书第 14 页的教室物品插图：电视、椅子、投影仪、废纸篓、圆珠笔、电脑、练习本、黑板、桌子、书、书包和一张纸。",
+            "caption": "Los objetos de la clase · 教室里的物品"
+          }
+        ],
+        "titleZh": "4. 教室里的东西",
+        "introZh": "这些教室物品的西语名称你会吗？先看图，再把它们和中文意思配对。"
+      },
+      {
+        "type": "match",
+        "title": "¿Cómo se llama?",
+        "instructions": "Elige el significado chino de cada palabra. Fíjate en el objeto correspondiente de la ilustración.",
+        "options": [
+          "椅子",
+          "投影仪",
+          "电视",
+          "废纸篓",
+          "圆珠笔",
+          "电脑",
+          "书包",
+          "黑板"
+        ],
+        "prompts": [
+          {
+            "label": "televisor",
+            "answer": "电视"
+          },
+          {
+            "label": "silla",
+            "answer": "椅子"
+          },
+          {
+            "label": "proyector",
+            "answer": "投影仪"
+          },
+          {
+            "label": "papelera",
+            "answer": "废纸篓"
+          },
+          {
+            "label": "bolígrafo",
+            "answer": "圆珠笔"
+          },
+          {
+            "label": "ordenador",
+            "answer": "电脑"
+          },
+          {
+            "label": "mochila",
+            "answer": "书包"
+          },
+          {
+            "label": "pizarra",
+            "answer": "黑板"
+          }
+        ],
+        "titleZh": "它们叫什么？",
+        "instructionsZh": "为每个词选择对应的中文意思，并注意插图中相应的物品。"
+      },
+      {
+        "type": "grammar",
+        "title": "ser、tener 与 llamarse",
+        "paragraphs": [
+          "这三个动词是自我介绍的核心。**llamarse** 是代词式动词，代词随人称变化。"
+        ],
+        "head": [
+          "人称",
+          "ser",
+          "tener",
+          "llamarse"
+        ],
+        "rows": [
+          [
+            "yo",
+            "soy",
+            "tengo",
+            "me llamo"
+          ],
+          [
+            "tú",
+            "eres",
+            "tienes",
+            "te llamas"
+          ],
+          [
+            "él / ella / usted",
+            "es",
+            "tiene",
+            "se llama"
+          ],
+          [
+            "nosotros / nosotras",
+            "somos",
+            "tenemos",
+            "nos llamamos"
+          ],
+          [
+            "vosotros / vosotras",
+            "sois",
+            "tenéis",
+            "os llamáis"
+          ],
+          [
+            "ellos / ellas / ustedes",
+            "son",
+            "tienen",
+            "se llaman"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "Me llamo Lucía y soy de Perú.",
+            "note": "介绍姓名与国籍。",
+            "translation": "我叫 Lucía，来自秘鲁。"
+          },
+          {
+            "sentence": "Tengo veinte años y soy estudiante.",
+            "note": "介绍年龄与身份。",
+            "translation": "我二十岁，是学生。"
+          },
+          {
+            "sentence": "¿Cómo te llamas? ¿De dónde eres?",
+            "note": "询问姓名与来源。",
+            "translation": "你叫什么名字？你来自哪里？"
+          }
+        ],
+        "titleZh": "动词 ser（是）、tener（有）与 llamarse（叫作）"
+      },
+      {
+        "type": "grammar",
+        "title": "冠词、性与数",
+        "paragraphs": [
+          "名词有阳性和阴性，通常以 **-o / -a** 区分；冠词和形容词也要跟着变化。"
+        ],
+        "head": [
+          "",
+          "单数",
+          "复数"
+        ],
+        "rows": [
+          [
+            "阳性",
+            "el libro",
+            "los libros"
+          ],
+          [
+            "阴性",
+            "la silla",
+            "las sillas"
+          ],
+          [
+            "不定冠词 · 阳性",
+            "un profesor",
+            "unos profesores"
+          ],
+          [
+            "不定冠词 · 阴性",
+            "una profesora",
+            "unas profesoras"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "un estudiante / una estudiante",
+            "note": "有些名词的阴阳性只靠冠词区分。",
+            "translation": "一名男学生／一名女学生"
+          },
+          {
+            "sentence": "un profesor español / una profesora española",
+            "note": "形容词也要与名词的性、数一致。",
+            "translation": "一位西班牙男老师／一位西班牙女老师"
+          }
+        ]
+      },
+      {
+        "type": "illustration",
+        "title": "6. Aficiones",
+        "intro": "Aquí tienes doce imágenes con las letras A–L. Relaciona cada letra con la actividad correspondiente.",
+        "variant": "figures",
+        "columns": 1,
+        "items": [
+          {
+            "src": "assets/illustrations/aula-1/u1-aficiones.webp",
+            "alt": "原书第 15 页的十二格兴趣图标：A 到 L 分别表示健身房、唱歌、看电视、足球、阅读、滑雪、旅行、写作、做饭、弹吉他、跳舞和网球。",
+            "caption": "¿Qué le gusta hacer? · 兴趣爱好图标 A–L"
+          }
+        ],
+        "titleZh": "6. 兴趣爱好",
+        "introZh": "这里有十二张带字母 A–L 的图片。把每个字母与相应的活动配对。"
+      },
+      {
+        "type": "match",
+        "title": "Aficiones A–L",
+        "instructions": "Mira la cuadrícula de imágenes. Elige la actividad que corresponde a cada letra.",
+        "options": [
+          "ir al gimnasio",
+          "cantar",
+          "ver la tele",
+          "el fútbol",
+          "leer",
+          "esquiar",
+          "viajar",
+          "escribir",
+          "cocinar",
+          "tocar la guitarra",
+          "bailar",
+          "el tenis"
+        ],
+        "prompts": [
+          {
+            "label": "A",
+            "answer": "ir al gimnasio",
+            "selectLabel": "图片 A 对应的活动"
+          },
+          {
+            "label": "B",
+            "answer": "cantar",
+            "selectLabel": "图片 B 对应的活动"
+          },
+          {
+            "label": "C",
+            "answer": "ver la tele",
+            "selectLabel": "图片 C 对应的活动"
+          },
+          {
+            "label": "D",
+            "answer": "el fútbol",
+            "selectLabel": "图片 D 对应的活动"
+          },
+          {
+            "label": "E",
+            "answer": "leer",
+            "selectLabel": "图片 E 对应的活动"
+          },
+          {
+            "label": "F",
+            "answer": "esquiar",
+            "selectLabel": "图片 F 对应的活动"
+          },
+          {
+            "label": "G",
+            "answer": "viajar",
+            "selectLabel": "图片 G 对应的活动"
+          },
+          {
+            "label": "H",
+            "answer": "escribir",
+            "selectLabel": "图片 H 对应的活动"
+          },
+          {
+            "label": "I",
+            "answer": "cocinar",
+            "selectLabel": "图片 I 对应的活动"
+          },
+          {
+            "label": "J",
+            "answer": "tocar la guitarra",
+            "selectLabel": "图片 J 对应的活动"
+          },
+          {
+            "label": "K",
+            "answer": "bailar",
+            "selectLabel": "图片 K 对应的活动"
+          },
+          {
+            "label": "L",
+            "answer": "el tenis",
+            "selectLabel": "图片 L 对应的活动"
+          }
+        ],
+        "titleZh": "兴趣活动 A–L",
+        "instructionsZh": "看图片网格，选择每个字母对应的活动。"
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "Letras y sonidos",
+        "body": "En español, **c** se pronuncia como /k/ delante de a, o, u (*casa, comida, cuna*), y como /θ/ o /s/ delante de e, i (*cine, cena*). **g** suena /g/ delante de a, o, u (*gato, gota, gustar*), y como /x/ delante de e, i (*gente, gimnasio*). En **gue / gui**, la u no se pronuncia; en **que / qui**, la u tampoco se pronuncia. Escucha los audios del Ejercicio 5 y repite.",
+        "titleZh": "字母与发音",
+        "translation": "西班牙语中，**c** 在 a、o、u 前读 /k/（如 casa、comida、cuna），在 e、i 前读 /θ/ 或 /s/（如 cine、cena）。**g** 在 a、o、u 前读 /g/（如 gato、gota、gustar），在 e、i 前读 /x/（如 gente、gimnasio）。在 **gue / gui** 中，u 不发音；在 **que / qui** 中，u 也不发音。听练习 5 的音频并跟读。"
+      },
+      {
+        "type": "illustration",
+        "title": "7. En la recepción",
+        "intro": "Mira el formulario de la escuela. Después contesta las preguntas sobre el primer estudiante.",
+        "variant": "cards",
+        "columns": 1,
+        "items": [
+          {
+            "src": "assets/illustrations/aula-1/u1-recepcion.webp",
+            "alt": "原书第 16 页活动 7A 的网页表单：Escuela Velázquez 正在登记三位学生的个人信息。",
+            "caption": "Escuela Velázquez · Formulario de inscripción",
+            "captionZh": "维拉斯克斯语言学校 · 报名表"
+          }
+        ],
+        "titleZh": "7. 在学校前台",
+        "introZh": "看这所语言学校的报名表，然后回答关于第一位学生的问题。"
+      },
+      {
+        "type": "quiz",
+        "title": "En la recepción · 1",
+        "question": "¿Cómo se llama el primer estudiante?",
+        "options": [
+          "Paulo",
+          "Karla",
+          "Barbara"
+        ],
+        "answer": 0,
+        "explanation": "En el formulario: Nombre: Paulo; Apellido: de Souza. 中文：报名表上写着：名字 Paulo；姓氏 de Souza。",
+        "titleZh": "在学校前台 · 1",
+        "questionZh": "第一位学生叫什么名字？",
+        "optionsZh": [
+          "保罗",
+          "卡拉",
+          "芭芭拉"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "En la recepción · 2",
+        "question": "¿Cuál es la nacionalidad de Paulo?",
+        "options": [
+          "brasileño",
+          "español",
+          "francés"
+        ],
+        "answer": 0,
+        "explanation": "En el formulario aparece: Nacionalidad: brasileño. 中文：报名表上写着：国籍 brasileño（巴西）。",
+        "titleZh": "在学校前台 · 2",
+        "questionZh": "保罗是哪国人？",
+        "optionsZh": [
+          "巴西人",
+          "西班牙人",
+          "法国人"
+        ]
+      },
+      {
+        "type": "vocabulary",
+        "title": "数字、国籍与职业",
+        "items": [
+          {
+            "term": "uno, dos, tres… diez",
+            "translation": "1–10",
+            "example": "Uno, dos, tres, cuatro, cinco…",
+            "exampleZh": "一、二、三、四、五……"
+          },
+          {
+            "term": "once, doce… veinte",
+            "translation": "11–20"
+          },
+          {
+            "term": "profesor / profesora",
+            "translation": "教师"
+          },
+          {
+            "term": "estudiante",
+            "translation": "学生"
+          },
+          {
+            "term": "médico / médica",
+            "translation": "医生"
+          },
+          {
+            "term": "mexicano / mexicana",
+            "translation": "墨西哥的"
+          },
+          {
+            "term": "español / española",
+            "translation": "西班牙的；西班牙语"
+          },
+          {
+            "term": "¿De dónde eres?",
+            "translation": "你来自哪里？",
+            "example": "Soy de Argentina. ¿Y tú?",
+            "exampleZh": "我来自阿根廷。你呢？"
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "不会说，就先问",
+        "body": "**¿Qué significa…?** 问意思，**¿Cómo se dice… en español?** 问说法，**¿Cómo se escribe?** 问拼写，**¿Cómo se pronuncia?** 问发音。"
+      }
+    ],
+    "practicar": [
+      {
+        "type": "illustration",
+        "title": "9. Mis palabras",
+        "intro": "Cuatro personajes piensan en sus palabras favoritas. ¿Cuáles reconoces?",
+        "variant": "figures",
+        "columns": 1,
+        "items": [
+          {
+            "src": "assets/illustrations/aula-1/u1-mis-palabras.webp",
+            "alt": "原书第 18 页的四格卡通插图：四个人物分别想到 cine、viajes、amor 和 amistad。",
+            "caption": "Cine · Viajes · Amor · Amistad",
+            "captionZh": "电影 · 旅行 · 爱 · 友谊"
+          }
+        ],
+        "titleZh": "9. 我的词语",
+        "introZh": "四个人物正在想自己最喜欢的词。你认识哪几个？"
+      },
+      {
+        "type": "lexicon",
+        "title": "Mis palabras importantes",
+        "instructions": "Toca cada palabra para ver su traducción. ¿Cuáles serían tus cuatro palabras importantes?",
+        "items": [
+          {
+            "term": "cine",
+            "translation": "电影；电影院"
+          },
+          {
+            "term": "viajes",
+            "translation": "旅行（复数）"
+          },
+          {
+            "term": "amor",
+            "translation": "爱；爱情"
+          },
+          {
+            "term": "amistad",
+            "translation": "友谊"
+          }
+        ],
+        "titleZh": "我的重要词语",
+        "instructionsZh": "点击每个词查看中文翻译。如果要选四个最重要的词，你会选哪四个？"
+      },
+      {
+        "type": "quiz",
+        "title": "La fiesta · 1",
+        "question": "En la fiesta, Peter dice que es…",
+        "options": [
+          "americano",
+          "inglés",
+          "español"
+        ],
+        "answer": 0,
+        "explanation": "Peter dice: «No, no, americano». 中文：Peter 说：“不，不，我是美国人。”",
+        "titleZh": "聚会 · 1",
+        "questionZh": "在聚会上，Peter 说自己是……",
+        "optionsZh": [
+          "美国人",
+          "英国人",
+          "西班牙人"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "La fiesta · 2",
+        "question": "¿Cuál es la profesión de Ana?",
+        "options": [
+          "periodista",
+          "profesora",
+          "estudiante"
+        ],
+        "answer": 0,
+        "explanation": "Ana se presenta: «Soy periodista». 中文：Ana 自我介绍说：“我是记者。”",
+        "titleZh": "聚会 · 2",
+        "questionZh": "Ana 的职业是什么？",
+        "optionsZh": [
+          "记者",
+          "教师",
+          "学生"
+        ]
+      },
+      {
+        "type": "text",
+        "title": "个人信息问答",
+        "paragraphs": [
+          "把下列问题连成一段自我介绍，并与同伴互相提问。"
+        ],
+        "bullets": [
+          "¿Cómo te llamas? —— Me llamo… （你叫什么名字？——我叫……）",
+          "¿De dónde eres? —— Soy de… （你来自哪里？——我来自……）",
+          "¿A qué te dedicas? —— Soy… / Trabajo en… （你做什么工作？——我是……／我在……工作。）",
+          "¿Cuántos años tienes? —— Tengo… años. （你多大了？——我……岁。）",
+          "¿Tienes teléfono? —— Sí, tengo… / No, no tengo. （你有电话吗？——有，我有……／没有。）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "选对动词形式",
+        "question": "Yo ___ de España y ___ estudiante.",
+        "options": [
+          "soy / soy",
+          "estoy / soy",
+          "soy / estoy"
+        ],
+        "answer": 0,
+        "explanation": "国籍与身份都用 ser：Soy de España. Soy estudiante. 中文：（我来自西班牙。我是学生。）",
+        "questionZh": "我___西班牙人，___学生。",
+        "optionsZh": [
+          "我是（ser）/ 我是（ser）",
+          "我在（estar）/ 我是（ser）",
+          "我是（ser）/ 我在（estar）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "怎样回答姓名",
+        "question": "对方问「¿Cómo te llamas?」，你可以回答：",
+        "options": [
+          "Me llamo Ana.",
+          "Tengo veinte años.",
+          "Soy de México."
+        ],
+        "answer": 0,
+        "explanation": "¿Cómo te llamas? 问名字；回答用 Me llamo + 名字。",
+        "optionsZh": [
+          "我叫安娜。",
+          "我二十岁。",
+          "我来自墨西哥。"
+        ]
+      },
+      {
+        "type": "illustration",
+        "title": "11. Los compañeros de la clase",
+        "intro": "Mira el cartel de Anne Wagner. ¿Qué información personal encuentras?",
+        "variant": "figures",
+        "columns": 1,
+        "items": [
+          {
+            "src": "assets/illustrations/aula-1/u1-cartel-anne.webp",
+            "alt": "原书第 19 页的班级海报：Anne Wagner 的照片周围贴着写有年龄、国籍、职业、邮箱、电话和兴趣爱好的便签。",
+            "caption": "El cartel de Anne Wagner",
+            "captionZh": "安妮·瓦格纳的班级海报"
+          }
+        ],
+        "titleZh": "11. 班里的同学",
+        "introZh": "看 Anne Wagner 的海报。你能找到哪些个人信息？"
+      },
+      {
+        "type": "fill",
+        "title": "La ficha de Anne",
+        "instructions": "Completa con la información del cartel. Escribe en español.",
+        "items": [
+          {
+            "prompt": "Anne es ___ (nacionalidad).",
+            "answers": [
+              "alemana"
+            ],
+            "promptZh": "安妮是___（国籍）。"
+          },
+          {
+            "prompt": "Anne tiene ___ años.",
+            "answers": [
+              "27",
+              "veintisiete"
+            ],
+            "promptZh": "安妮___岁。"
+          },
+          {
+            "prompt": "Anne es ___ gráfica.",
+            "answers": [
+              "diseñadora"
+            ],
+            "promptZh": "安妮是___设计师（职业）。"
+          }
+        ],
+        "titleZh": "安妮的资料卡",
+        "instructionsZh": "根据海报上的信息填空，用西班牙语填写。"
+      },
+      {
+        "type": "quiz",
+        "title": "Sobre Anne · 1",
+        "question": "¿De qué ciudad es Anne?",
+        "options": [
+          "de Stuttgart",
+          "de Múnich",
+          "de Berlín"
+        ],
+        "answer": 0,
+        "explanation": "En el cartel: «Es alemana, de Stuttgart». 中文：海报上写着：“她是德国人，来自斯图加特。”",
+        "titleZh": "关于安妮 · 1",
+        "questionZh": "Anne 来自哪个城市？",
+        "optionsZh": [
+          "斯图加特",
+          "慕尼黑",
+          "柏林"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "Sobre Anne · 2",
+        "question": "¿Qué palabra NO aparece en su cartel?",
+        "options": [
+          "viajes",
+          "ropa",
+          "familia"
+        ],
+        "answer": 2,
+        "explanation": "En el cartel aparecen amigo, vacaciones, ropa, por favor y libro; no aparece «familia». 中文：海报上出现了 amigo（朋友）、vacaciones（假期）、ropa（衣服）、por favor（请）和 libro（书），没有出现 familia（家人）。",
+        "titleZh": "关于安妮 · 2",
+        "questionZh": "她的海报上没有出现哪个词？",
+        "optionsZh": [
+          "旅行",
+          "衣服",
+          "家人"
+        ]
+      }
+    ],
+    "viajar": [
+      {
+        "type": "illustration",
+        "title": "12. Los nombres en español",
+        "intro": "Lee el cómic y observa cómo cambia la forma de llamar al señor Martínez según quién habla. ¿Es igual en tu lengua en situaciones parecidas?",
+        "variant": "cards",
+        "columns": 3,
+        "items": [
+          {
+            "src": "assets/illustrations/aula-1/u1-comic-1.webp",
+            "alt": "漫画第 1 格：员工对 Martínez 先生说 «Buenos días, señor Martínez»。",
+            "caption": "1"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-comic-2.webp",
+            "alt": "漫画第 2 格：女同事向 Francisco 问好。",
+            "caption": "2"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-comic-3.webp",
+            "alt": "漫画第 3 格：老板在办公室里大喊 «¡Martínez!»。",
+            "caption": "3"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-comic-4.webp",
+            "alt": "漫画第 4 格：女友打电话问 «¿Con el señor Martínez Ortega, por favor?»。",
+            "caption": "4"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-comic-5.webp",
+            "alt": "漫画第 5 格：同事回答 «Francisco Martínez Ortega»。",
+            "caption": "5"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-comic-6.webp",
+            "alt": "漫画第 6 格：酒吧里的朋友喊他 «¡Hombre, Paquito!»。",
+            "caption": "6"
+          },
+          {
+            "src": "assets/illustrations/aula-1/u1-comic-7.webp",
+            "alt": "漫画第 7 格：邻居小孩对他说 «Hola, Pichurri»。",
+            "caption": "7"
+          }
+        ],
+        "titleZh": "12. 西班牙语中的名字",
+        "introZh": "读一读漫画，观察同一个人在不同人面前怎样被称呼。在你的语言里，类似场合也有不同叫法吗？"
+      },
+      {
+        "type": "text",
+        "title": "¿Cómo lo llaman?",
+        "paragraphs": [
+          "En el cómic, la misma persona recibe nombres diferentes según la situación y la relación con quien habla."
+        ],
+        "bullets": [
+          "Un empleado lo llama **señor Martínez**. （一位员工称他 **马丁内斯先生**。）",
+          "Una compañera lo llama **Francisco**. （一位女同事称他 **弗朗西斯科**。）",
+          "Su jefe lo llama **Martínez**. （他的老板称他 **马丁内斯**。）",
+          "Su novia lo llama **Francisco Martínez Ortega**. （他的女友称他 **弗朗西斯科·马丁内斯·奥尔特加**。）",
+          "En el bar, un amigo lo llama **Paquito**. （在酒吧里，一位朋友称他 **帕基托**。）",
+          "Un vecino lo llama **Pichurri**. （一位邻居称他 **皮丘里**。）"
+        ],
+        "titleZh": "他们怎么称呼他？",
+        "translation": "在漫画中，同一个人会根据场合以及与说话人的关系，得到不同的称呼。"
+      },
+      {
+        "type": "quiz",
+        "title": "El cómic · 1",
+        "question": "¿Cómo lo llama su jefe?",
+        "options": [
+          "Martínez",
+          "Francisco",
+          "Pichurri"
+        ],
+        "answer": 0,
+        "explanation": "En la viñeta 3, el jefe grita: «¡Martínez!». 中文：第 3 格中，老板喊道：“马丁内斯！”",
+        "titleZh": "漫画 · 1",
+        "questionZh": "他的老板怎么称呼他？",
+        "optionsZh": [
+          "马丁内斯（姓）",
+          "弗朗西斯科（名）",
+          "皮丘里（昵称）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "El cómic · 2",
+        "question": "¿Cómo lo llama un amigo en el bar?",
+        "options": [
+          "Paquito",
+          "Señor Martínez",
+          "Francisco Martínez Ortega"
+        ],
+        "answer": 0,
+        "explanation": "En la viñeta 6, su amigo exclama: «¡Hombre, Paquito!». 中文：第 6 格中，他的朋友喊道：“嘿，帕基托！”",
+        "titleZh": "漫画 · 2",
+        "questionZh": "酒吧里的朋友怎么称呼他？",
+        "optionsZh": [
+          "帕基托（昵称）",
+          "马丁内斯先生",
+          "弗朗西斯科·马丁内斯·奥尔特加（全名）"
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "culture",
+        "title": "名字、姓氏与称呼",
+        "body": "西语国家的人通常有一个名字和两个姓氏（父姓 + 母姓）。正式场合可用 **señor / señora + 姓氏**；**don / doña + 名字** 则是一种尊敬又亲切的称呼。昵称的使用取决于关系亲疏和场合。"
+      },
+      {
+        "type": "vocabulary",
+        "title": "从名字到昵称",
+        "items": [
+          {
+            "term": "José",
+            "translation": "昵称 Pepe"
+          },
+          {
+            "term": "Ignacio",
+            "translation": "昵称 Nacho"
+          },
+          {
+            "term": "Dolores",
+            "translation": "昵称 Lola"
+          },
+          {
+            "term": "Enrique",
+            "translation": "昵称 Quique"
+          },
+          {
+            "term": "Manuel",
+            "translation": "昵称 Manolo"
+          },
+          {
+            "term": "Antonio",
+            "translation": "昵称 Toño"
+          }
+        ]
+      },
+      {
+        "type": "illustration",
+        "title": "Vídeo · En construcción",
+        "intro": "Fotograma del vídeo de la unidad. Después de verlo, completa tu reflexión: ¿qué es lo más importante para ti de esta unidad?",
+        "variant": "figures",
+        "columns": 1,
+        "items": [
+          {
+            "src": "assets/illustrations/aula-1/u1-video.webp",
+            "alt": "单元视频的静止画面：一名男子坐在车内，镜子中映出街景。",
+            "caption": "Fotograma del vídeo de la Unidad 1",
+            "captionZh": "第一单元视频静帧"
+          }
+        ],
+        "titleZh": "视频 · 边学边建",
+        "introZh": "这是本单元视频的静帧。看完后，补充你对本单元的反思：这一单元里最重要的是什么？"
+      },
+      {
+        "type": "text",
+        "title": "En construcción · 我的单元回顾",
+        "paragraphs": [
+          "用一两句话回答下面的问题，作为本课的自我评价。"
+        ],
+        "bullets": [
+          "Lo más importante para mí: … （对我来说最重要的是：……）",
+          "Palabras y expresiones que quiero recordar: … （我想记住的词语和表达：……）",
+          "Algo interesante sobre la cultura hispana: … （关于西语文化，我觉得有趣的一点：……）",
+          "Quiero saber más sobre: … （我想进一步了解：……）"
+        ],
+        "titleZh": "En construcción（边学边建）· 我的单元回顾"
+      }
+    ]
+  }
+}

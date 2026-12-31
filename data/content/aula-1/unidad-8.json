@@ -1,0 +1,262 @@
+{
+  "unit": "aula-1/unidad-8",
+  "modules": {
+    "empezar": [
+      {
+        "type": "callout",
+        "tone": "note",
+        "title": "学习起点",
+        "body": "先看一个街区的照片：哪里有广场、商店、地铁站？这一课要用 **hay / está** 说清“有什么、在哪里”，再描绘自己心中的理想街区。"
+      }
+    ],
+    "comprender": [
+      {
+        "type": "text",
+        "title": "读街区，找方位",
+        "paragraphs": [
+          "本栏目通过街区地图、城市介绍和居民访谈，练习辨认地点、理解方位表达并概括一个地方的特点。读图时先看标题和图例，再按“从中心到四周”的顺序找地点。"
+        ]
+      }
+    ],
+    "explorar": [
+      {
+        "type": "grammar",
+        "title": "cuantificadores：algún / ningún / muchos",
+        "paragraphs": [
+          "这些词放在名词前，要与名词的性、数一致；**ningún** 在阳性单数名词前使用，阴性形式是 **ninguna**。"
+        ],
+        "head": [
+          "含义",
+          "阳性单数",
+          "阳性复数",
+          "阴性单数",
+          "阴性复数"
+        ],
+        "rows": [
+          [
+            "某个 / 一些",
+            "algún",
+            "algunos",
+            "alguna",
+            "algunas"
+          ],
+          [
+            "没有任何",
+            "ningún",
+            "—",
+            "ninguna",
+            "—"
+          ],
+          [
+            "很多",
+            "mucho",
+            "muchos",
+            "mucha",
+            "muchas"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "¿Hay algún banco cerca? — No, no hay ningún banco.",
+            "note": "疑问与否定中的搭配。",
+            "translation": "附近有银行吗？——没有，一家银行也没有。"
+          },
+          {
+            "sentence": "En mi barrio hay muchas tiendas y algunos parques.",
+            "note": "复数形式随名词变化。",
+            "translation": "我住的街区有很多商店和几座公园。"
+          }
+        ],
+        "titleZh": "数量表达：algún / ningún / muchos"
+      },
+      {
+        "type": "grammar",
+        "title": "地点表达与方位",
+        "head": [
+          "表达",
+          "含义",
+          "例句"
+        ],
+        "rows": [
+          [
+            "al lado de",
+            "在……旁边",
+            "El banco está al lado de la plaza."
+          ],
+          [
+            "cerca de / lejos de",
+            "离……近 / 远",
+            "Mi casa está lejos del metro."
+          ],
+          [
+            "enfrente de",
+            "在……对面",
+            "La farmacia está enfrente del parque."
+          ],
+          [
+            "delante de / detrás de",
+            "在……前面 / 后面",
+            "El coche está delante del hotel."
+          ],
+          [
+            "a la derecha / a la izquierda",
+            "在右边 / 左边",
+            "Gire a la derecha."
+          ],
+          [
+            "en la esquina / entre",
+            "在拐角 / 在……之间",
+            "El quiosco está en la esquina."
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "Perdone, ¿sabe si hay un supermercado por aquí?",
+            "note": "礼貌问路。",
+            "translation": "打扰一下，您知道这附近有超市吗？"
+          },
+          {
+            "sentence": "Siga todo recto y gire a la izquierda.",
+            "note": "指路常用命令式。",
+            "translation": "一直往前走，然后左转。"
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "title": "问路与指路",
+        "bullets": [
+          "¿Dónde está la parada de metro? — Está aquí cerca, a la derecha. （地铁站在哪里？——就在附近，在右边。）",
+          "¿Cómo se va a la estación? — Todo recto y luego a la izquierda. （去车站怎么走？——一直往前走，然后左转。）",
+          "¿Hay una farmacia cerca? — Sí, hay una en la esquina. （附近有药店吗？——有，拐角处有一家。）",
+          "Está entre el banco y la panadería. / Está enfrente del parque. （它在银行和面包店之间。／它在公园对面。）",
+          "No está lejos: se tarda unos cinco minutos. （不远，大约需要五分钟。）"
+        ]
+      },
+      {
+        "type": "vocabulary",
+        "title": "城市服务与街区形容词",
+        "items": [
+          {
+            "term": "la panadería / la farmacia",
+            "translation": "面包店 / 药店"
+          },
+          {
+            "term": "el supermercado / el mercado",
+            "translation": "超市 / 市场"
+          },
+          {
+            "term": "la estación de metro / el autobús",
+            "translation": "地铁站 / 公交车"
+          },
+          {
+            "term": "el banco / la oficina de correos",
+            "translation": "银行 / 邮局"
+          },
+          {
+            "term": "la plaza / el parque / el centro comercial",
+            "translation": "广场 / 公园 / 购物中心"
+          },
+          {
+            "term": "tranquilo / ruidoso",
+            "translation": "安静的 / 嘈杂的"
+          },
+          {
+            "term": "céntrico / moderno / antiguo",
+            "translation": "市中心的 / 现代的 / 古老的"
+          },
+          {
+            "term": "bonito / cómodo / seguro",
+            "translation": "漂亮的 / 便利的 / 安全的"
+          },
+          {
+            "term": "¿Qué hay en tu barrio?",
+            "translation": "你的街区有什么？"
+          }
+        ]
+      }
+    ],
+    "practicar": [
+      {
+        "type": "text",
+        "title": "描绘一个街区",
+        "bullets": [
+          "Mi barrio es tranquilo y céntrico. （我住的街区安静又位于市中心。）",
+          "Hay una plaza, dos supermercados y muchos árboles. （有一个广场、两家超市和很多树。）",
+          "El metro está al lado de la plaza. （地铁站在广场旁边。）",
+          "Lo que más me gusta de mi barrio es… （我最喜欢我的街区的……）",
+          "En mi barrio ideal no hay coches y hay muchos espacios verdes. （在我理想的街区里没有汽车，有很多绿地。）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "存在句",
+        "question": "En mi barrio ___ una farmacia.",
+        "options": [
+          "hay",
+          "está",
+          "es"
+        ],
+        "answer": 0,
+        "explanation": "表示“某处有某物”用 hay。",
+        "questionZh": "我住的街区___一家药店。",
+        "optionsZh": [
+          "有（hay）",
+          "在（está）",
+          "是（es）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "方位短语",
+        "question": "El banco está ___ del supermercado, en la misma acera.",
+        "options": [
+          "al lado",
+          "debajo",
+          "entre"
+        ],
+        "answer": 0,
+        "explanation": "al lado de 表示“在……旁边”；del = de + el。",
+        "questionZh": "银行在超市___，就在同一侧人行道上。",
+        "optionsZh": [
+          "旁边（al lado）",
+          "下面（debajo）",
+          "之间（entre）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "问路",
+        "question": "¿___ está la parada de metro?",
+        "options": [
+          "Dónde",
+          "Cuál",
+          "Cuánto"
+        ],
+        "answer": 0,
+        "explanation": "询问地点用 ¿Dónde está…?。",
+        "questionZh": "地铁站___？",
+        "optionsZh": [
+          "在哪里（Dónde）",
+          "哪一个（Cuál）",
+          "多少钱（Cuánto）"
+        ]
+      }
+    ],
+    "viajar": [
+      {
+        "type": "callout",
+        "tone": "culture",
+        "title": "Pamplona：一座宜居城市？",
+        "body": "本课的结尾以西班牙北部的潘普洛纳（Pamplona）为例，讨论一座城市为什么适合生活。潘普洛纳以奔牛节闻名，而阅读更关注居民的日常生活：街道、服务、绿地与社区感。"
+      },
+      {
+        "type": "text",
+        "title": "我心中的理想街区",
+        "paragraphs": [
+          "画一张简单的街区地图，标出 6–8 个地点；用 **hay / está / al lado de / cerca de / entre** 写一段 5–6 句的介绍，并说明“最棒的一点”是什么。"
+        ]
+      }
+    ]
+  }
+}

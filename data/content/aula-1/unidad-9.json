@@ -1,0 +1,283 @@
+{
+  "unit": "aula-1/unidad-9",
+  "modules": {
+    "empezar": [
+      {
+        "type": "callout",
+        "tone": "note",
+        "title": "学习起点",
+        "body": "先看一份租房信息：房间怎样？房主是什么样的人？这一课要从“经历、能力、性格”三方面，选出最合适的候选人或室友。"
+      }
+    ],
+    "comprender": [
+      {
+        "type": "text",
+        "title": "从自述中认识一个人",
+        "paragraphs": [
+          "本栏目通过人物自述、征友信息和测试，练习辨认性格词、工作经历与兴趣爱好。读的时候先找“会什么、做过什么”，再判断他是否适合某个角色。"
+        ]
+      }
+    ],
+    "explorar": [
+      {
+        "type": "grammar",
+        "title": "现在完成时：haber + 过去分词",
+        "paragraphs": [
+          "**haber** 的现在时 + 过去分词，用来谈过去发生、与现在有关的经历；常与 **ya, todavía no, alguna vez, nunca, dos veces** 等表达连用。"
+        ],
+        "head": [
+          "人称",
+          "haber",
+          "hablar",
+          "comer",
+          "vivir"
+        ],
+        "rows": [
+          [
+            "yo",
+            "he",
+            "he hablado",
+            "he comido",
+            "he vivido"
+          ],
+          [
+            "tú",
+            "has",
+            "has hablado",
+            "has comido",
+            "has vivido"
+          ],
+          [
+            "él / ella / usted",
+            "ha",
+            "ha hablado",
+            "ha comido",
+            "ha vivido"
+          ],
+          [
+            "nosotros / nosotras",
+            "hemos",
+            "hemos hablado",
+            "hemos comido",
+            "hemos vivido"
+          ],
+          [
+            "vosotros / vosotras",
+            "habéis",
+            "habéis hablado",
+            "habéis comido",
+            "habéis vivido"
+          ],
+          [
+            "ellos / ellas / ustedes",
+            "han",
+            "han hablado",
+            "han comido",
+            "han vivido"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "¿Has trabajado alguna vez en el extranjero?",
+            "note": "询问经历。",
+            "translation": "你曾在国外工作过吗？"
+          },
+          {
+            "sentence": "Yo ya he vivido en tres ciudades, pero todavía no he conducido.",
+            "note": "ya / todavía no 与现在完成时搭配。",
+            "translation": "我已经住过三个城市，但还没开过车。"
+          }
+        ]
+      },
+      {
+        "type": "grammar",
+        "title": "过去分词的构成",
+        "head": [
+          "规则",
+          "例子",
+          "常见不规则"
+        ],
+        "rows": [
+          [
+            "-ar → -ado",
+            "hablar → hablado",
+            "—"
+          ],
+          [
+            "-er → -ido",
+            "comer → comido",
+            "hacer → hecho, ver → visto"
+          ],
+          [
+            "-ir → -ido",
+            "vivir → vivido",
+            "decir → dicho, poner → puesto"
+          ],
+          [
+            "—",
+            "—",
+            "escribir → escrito, abrir → abierto"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "He hecho un curso de español y he escrito tres correos.",
+            "note": "haber 不变，过去分词不随主语变化。",
+            "translation": "我上过一门西班牙语课程，还写过三封邮件。"
+          }
+        ]
+      },
+      {
+        "type": "grammar",
+        "title": "saber 与 poder + 动词原形",
+        "paragraphs": [
+          "**saber + 动词原形** 表示“会、懂得做某事”；**poder + 动词原形** 表示“能够、可以（条件允许）”。两个动词的第一人称都不规则：**sé / puedo**。"
+        ],
+        "examples": [
+          {
+            "sentence": "Sé conducir, pero no puedo aparcar aquí.",
+            "note": "“会开车”是能力；“不能在这里停车”是条件限制。",
+            "translation": "我会开车，但不能在这里停车。"
+          },
+          {
+            "sentence": "No sé nadar. / No puedo ir a la fiesta porque tengo que estudiar.",
+            "note": "注意区分不会与不能。",
+            "translation": "我不会游泳。／我不能去参加聚会，因为我得学习。"
+          }
+        ]
+      },
+      {
+        "type": "vocabulary",
+        "title": "频率与性格",
+        "items": [
+          {
+            "term": "siempre / casi siempre",
+            "translation": "总是 / 几乎总是"
+          },
+          {
+            "term": "a menudo / a veces",
+            "translation": "经常 / 有时"
+          },
+          {
+            "term": "casi nunca / nunca",
+            "translation": "几乎从不 / 从不"
+          },
+          {
+            "term": "una vez a la semana",
+            "translation": "每周一次"
+          },
+          {
+            "term": "trabajador / vago",
+            "translation": "勤劳的 / 懒惰的"
+          },
+          {
+            "term": "responsable / impaciente",
+            "translation": "负责任的 / 没耐心的"
+          },
+          {
+            "term": "generoso / egoísta",
+            "translation": "慷慨的 / 自私的"
+          },
+          {
+            "term": "ordenado / desordenado",
+            "translation": "整洁的 / 邋遢的"
+          },
+          {
+            "term": "¿Alguna vez has…?",
+            "translation": "你曾经……过吗？"
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "谈经历时的常用词",
+        "body": "**ya** 表示“已经”，**todavía no** 表示“还没有”，**alguna vez** 表示“曾经”，**nunca** 表示“从未”，**dos veces** 表示“两次”。它们通常放在 haber 前，或放在句末。"
+      }
+    ],
+    "practicar": [
+      {
+        "type": "text",
+        "title": "应聘：介绍经历与能力",
+        "bullets": [
+          "He trabajado en un restaurante durante dos veranos. （我曾在餐馆工作过两个夏天。）",
+          "Sé hablar inglés y un poco de japonés. （我会说英语，还会一点日语。）",
+          "Puedo trabajar los fines de semana. （我可以在周末工作。）",
+          "Todavía no he vivido fuera de mi país. （我还没有在国外生活过。）",
+          "Soy responsable, ordenado y bastante paciente. （我认真负责、做事有条理，也相当有耐心。）",
+          "¿Has tenido experiencia con niños? — Sí, alguna vez. （你有和孩子相处的经验吗？——有，有过一些。）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "现在完成时",
+        "question": "Yo ___ a Madrid dos veces.",
+        "options": [
+          "he viajado",
+          "has viajado",
+          "ha viajado"
+        ],
+        "answer": 0,
+        "explanation": "yo 对应 haber 的 he + viajado。",
+        "questionZh": "我___马德里两次。",
+        "optionsZh": [
+          "去过（he viajado）",
+          "你去过（has viajado）",
+          "他／她去过（ha viajado）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "saber 还是 poder",
+        "question": "No ___ nadar porque nunca he aprendido.",
+        "options": [
+          "sé",
+          "puedo",
+          "tengo"
+        ],
+        "answer": 0,
+        "explanation": "这里说的是“不会”这项技能，用 saber；No sé nadar。",
+        "questionZh": "我___游泳，因为我从没学过。",
+        "optionsZh": [
+          "会（sé）",
+          "能（puedo）",
+          "有（tengo）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "能力与条件",
+        "question": "No ___ ir a la fiesta porque tengo que estudiar.",
+        "options": [
+          "puedo",
+          "sé",
+          "tengo"
+        ],
+        "answer": 0,
+        "explanation": "因为要学习所以“不能去”，poder + 动词原形表示条件允许。",
+        "questionZh": "我___去聚会，因为我得学习。",
+        "optionsZh": [
+          "能／可以（puedo）",
+          "会（sé）",
+          "必须（tengo）"
+        ]
+      }
+    ],
+    "viajar": [
+      {
+        "type": "callout",
+        "tone": "culture",
+        "title": "Una nueva vida",
+        "body": "本课结尾通过人物报道与视频，观察人们如何做出改变生活的决定：搬去新的城市、换一份工作、开始一段不同的生活。读这类故事时，抓住“过去—转折—现在”的时间线，就能看清人的选择。",
+        "titleZh": "新生活"
+      },
+      {
+        "type": "text",
+        "title": "回望第一册：我的西语经历",
+        "paragraphs": [
+          "从 Unidad 0 走到这里，你已经能用西班牙语介绍自己、描述日常与城市、讲述喜好和过去的经历。用 6–8 句写一段“我的西语学习小传”，至少使用一次现在完成时，并列出接下来最想掌握的一项能力。"
+        ]
+      }
+    ]
+  }
+}

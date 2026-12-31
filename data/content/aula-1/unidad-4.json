@@ -1,0 +1,306 @@
+{
+  "unit": "aula-1/unidad-4",
+  "modules": {
+    "empezar": [
+      {
+        "type": "callout",
+        "tone": "note",
+        "title": "学习起点",
+        "body": "从一件商品、一家店和一张购物清单开始：这一课要学会指着物品问价、说明需要，并说出自己的偏好。"
+      }
+    ],
+    "comprender": [
+      {
+        "type": "text",
+        "title": "听懂购物场景",
+        "paragraphs": [
+          "本栏目围绕买 T 恤和出门旅行要带的物品，练习在商店、对话与清单中捕捉商品、颜色、尺寸和价格。"
+        ]
+      }
+    ],
+    "explorar": [
+      {
+        "type": "grammar",
+        "title": "指示形容词与代词",
+        "paragraphs": [
+          "根据物品与说话人的距离，选择 **este / ese / aquel** 及其阴阳性、单复数形式。中性 **esto** 用来指代未知的事物或整体情况。"
+        ],
+        "head": [
+          "",
+          "阳性单数",
+          "阳性复数",
+          "阴性单数",
+          "阴性复数"
+        ],
+        "rows": [
+          [
+            "近处",
+            "este",
+            "estos",
+            "esta",
+            "estas"
+          ],
+          [
+            "中距离",
+            "ese",
+            "esos",
+            "esa",
+            "esas"
+          ],
+          [
+            "远处",
+            "aquel",
+            "aquellos",
+            "aquella",
+            "aquellas"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "¿Esta camiseta o esa?",
+            "note": "在近处与中距离的两件商品之间选择。",
+            "translation": "这件 T 恤还是那件？"
+          },
+          {
+            "sentence": "¿Qué es esto?",
+            "note": "esto 不跟随名词的性数变化。",
+            "translation": "这是什么？"
+          }
+        ]
+      },
+      {
+        "type": "grammar",
+        "title": "tener que + 动词原形",
+        "paragraphs": [
+          "表示“必须、得做某事”，**tener** 随人称变位，**que** 后接动词原形。"
+        ],
+        "head": [
+          "人称",
+          "tener que + 动词原形"
+        ],
+        "rows": [
+          [
+            "yo",
+            "tengo que llevar"
+          ],
+          [
+            "tú",
+            "tienes que llevar"
+          ],
+          [
+            "él / ella / usted",
+            "tiene que llevar"
+          ],
+          [
+            "nosotros / nosotras",
+            "tenemos que llevar"
+          ],
+          [
+            "vosotros / vosotras",
+            "tenéis que llevar"
+          ],
+          [
+            "ellos / ellas / ustedes",
+            "tienen que llevar"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "Tengo que llevar una chaqueta marrón.",
+            "note": "出门前的必须清单。",
+            "translation": "我得带一件棕色外套。"
+          },
+          {
+            "sentence": "¿Qué tienes que llevar para el viaje?",
+            "note": "询问对方要带什么。",
+            "translation": "这次旅行你得带什么？"
+          }
+        ],
+        "titleZh": "必须做某事：tener que + 动词原形"
+      },
+      {
+        "type": "grammar",
+        "title": "ir 与 preferir",
+        "head": [
+          "人称",
+          "ir",
+          "preferir (e → ie)"
+        ],
+        "rows": [
+          [
+            "yo",
+            "voy",
+            "prefiero"
+          ],
+          [
+            "tú",
+            "vas",
+            "prefieres"
+          ],
+          [
+            "él / ella / usted",
+            "va",
+            "prefiere"
+          ],
+          [
+            "nosotros / nosotras",
+            "vamos",
+            "preferimos"
+          ],
+          [
+            "vosotros / vosotras",
+            "vais",
+            "preferís"
+          ],
+          [
+            "ellos / ellas / ustedes",
+            "van",
+            "prefieren"
+          ]
+        ],
+        "examples": [
+          {
+            "sentence": "Voy a la tienda de ropa.",
+            "note": "ir a + 地点。",
+            "translation": "我去服装店。"
+          },
+          {
+            "sentence": "¿Qué falda prefieres, la roja o la azul?",
+            "note": "preferir 表示“更喜欢”。",
+            "translation": "你更喜欢哪条裙子，红色的还是蓝色的？"
+          }
+        ],
+        "titleZh": "表示“去”的 ir 与表示“更喜欢”的 preferir"
+      },
+      {
+        "type": "vocabulary",
+        "title": "颜色、衣物与数字",
+        "items": [
+          {
+            "term": "rojo / azul / verde / amarillo / negro / blanco",
+            "translation": "红 / 蓝 / 绿 / 黄 / 黑 / 白"
+          },
+          {
+            "term": "marrón / gris / naranja / rosa",
+            "translation": "棕 / 灰 / 橙 / 粉"
+          },
+          {
+            "term": "la camiseta / la camisa",
+            "translation": "T 恤 / 衬衫"
+          },
+          {
+            "term": "la falda / el pantalón",
+            "translation": "裙子 / 裤子"
+          },
+          {
+            "term": "la chaqueta / el abrigo",
+            "translation": "外套 / 大衣"
+          },
+          {
+            "term": "los zapatos / las zapatillas",
+            "translation": "鞋 / 运动鞋"
+          },
+          {
+            "term": "cien, doscientos, quinientos, mil",
+            "translation": "100、200、500、1000"
+          },
+          {
+            "term": "¿Cuánto cuesta?",
+            "translation": "多少钱？",
+            "example": "¿Cuánto cuesta esta camiseta?",
+            "exampleZh": "这件 T 恤多少钱？"
+          }
+        ]
+      },
+      {
+        "type": "callout",
+        "tone": "tip",
+        "title": "qué + 名词，还是 cuál？",
+        "body": "后面跟名词时用 **qué**：*¿Qué falda prefieres?* 后面不跟名词、在选项中选择时用 **cuál / cuáles**：*¿Cuál prefieres, la roja o la azul?*",
+        "titleZh": "后面跟名词用 qué，在选项中选择用 cuál"
+      }
+    ],
+    "practicar": [
+      {
+        "type": "text",
+        "title": "购物与偏好的表达",
+        "bullets": [
+          "¿Tiene una camiseta azul? — Sí, ¿qué talla? （您有蓝色 T 恤吗？——有，您要什么尺码？）",
+          "¿Cuánto cuesta? — Cuesta veinte euros. （多少钱？——二十欧元。）",
+          "Me llevo esta. / Me llevo la roja. （我要这件。／我要红色的那件。）",
+          "Prefiero la pequeña. / Prefiero la azul. （我更喜欢小号的。／我更喜欢蓝色的。）",
+          "Tengo que llevar una chaqueta. （我得带一件外套。）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "二选一",
+        "question": "¿___ prefieres, la roja o la azul?",
+        "options": [
+          "Cuál",
+          "Qué",
+          "Quién"
+        ],
+        "answer": 0,
+        "explanation": "在没有出现名词、直接从选项中选时，用 ¿Cuál prefieres…?。",
+        "questionZh": "你更喜欢___，红色的还是蓝色的？",
+        "optionsZh": [
+          "哪一个（Cuál）",
+          "什么（Qué）",
+          "谁（Quién）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "必须做",
+        "question": "Tengo que ___ una chaqueta para el viaje.",
+        "options": [
+          "llevar",
+          "llevo",
+          "llevas"
+        ],
+        "answer": 0,
+        "explanation": "tener que 后面接动词原形。",
+        "questionZh": "这次旅行我必须___一件外套。",
+        "optionsZh": [
+          "带上（llevar，原形）",
+          "我带（llevo）",
+          "你带（llevas）"
+        ]
+      },
+      {
+        "type": "quiz",
+        "title": "描述物品",
+        "question": "La camiseta azul ___ muy pequeña.",
+        "options": [
+          "es",
+          "está",
+          "hay"
+        ],
+        "answer": 0,
+        "explanation": "描述物品的固有特征用 ser：La camiseta es pequeña.",
+        "questionZh": "那件蓝色 T 恤___很小。",
+        "optionsZh": [
+          "是（es，表固有特征）",
+          "在（está，表状态或位置）",
+          "有（hay）"
+        ]
+      }
+    ],
+    "viajar": [
+      {
+        "type": "callout",
+        "tone": "culture",
+        "title": "西班牙时尚品牌",
+        "body": "本课以 **Zara、Mango、Desigual** 等品牌为阅读线索，观察西班牙时尚产业如何走向世界。品牌名、面料和购物场景，也是理解当代西班牙社会生活的一扇窗口。"
+      },
+      {
+        "type": "text",
+        "title": "从商店到全球",
+        "paragraphs": [
+          "选一个你熟悉的服饰品牌，用学过的颜色、材质和风格形容词描述它；再用 **prefiero… porque…** 说明你喜欢或不喜欢的原因。"
+        ]
+      }
+    ]
+  }
+}
